@@ -1,0 +1,1936 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The reconfiguration of development finance: how shifting LP mandates are reshaping African venture capital</title>
+<meta name="description" content="Interactive version of a Dream VC paper by Emma Ruiters, Nebiyou Yirga Wolde and Yousef Hesham on how changing DFI mandates between 2023 and 2026 are reshaping African venture capital fundraising.">
+<link rel="canonical" href="https://emmaruiters.com/research/lp-mandates.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* All styles are scoped to .lpr so the block can be pasted into another page without clashing. */
+.lpr{
+  overflow-x:clip;
+  --ink:#171C2B; --ink-2:#4A5165; --ink-3:#6E7487;
+  --paper:#FFFFFF; --wash:#F5F4FA; --wash-2:#ECEAF5;
+  --rule:#E3E1EC; --rule-2:#CFCCDD;
+  --violet:#5B2FD6; --violet-deep:#3D1D9E; --violet-tint:#EEE9FC;
+  --teal:#1E9C8C; --blue:#2D5BB8; --amber:#E8912A; --other:#B9BDC9;
+  --earlier:#A5ABBA; --up:#2D5BB8; --down:#D2453F;
+  --serif:"Newsreader", Georgia, "Times New Roman", serif;
+  --sans:"Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wide:1120px; --text:680px;
+  color-scheme:light;
+  background:var(--paper); color:var(--ink);
+  font-family:var(--serif); font-size:18px; line-height:1.62;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  position:relative;
+}
+.lpr *,.lpr *::before,.lpr *::after{box-sizing:border-box}
+.lpr p,.lpr h1,.lpr h2,.lpr h3,.lpr h4,.lpr h5,.lpr ul,.lpr ol,.lpr figure,.lpr blockquote,.lpr dl,.lpr dd{margin:0;padding:0}
+.lpr ul,.lpr ol{list-style:none}
+.lpr a{color:var(--violet-deep);text-decoration-thickness:1px;text-underline-offset:3px}
+.lpr a:hover{color:var(--violet)}
+.lpr button{font:inherit;color:inherit;cursor:pointer}
+.lpr :focus-visible{outline:2px solid var(--violet);outline-offset:2px;border-radius:3px}
+.lpr strong{font-weight:500}
+.lpr .sans{font-family:var(--sans)}
+.lpr .wrap{max-width:var(--wide);margin:0 auto;padding:0 28px}
+.lpr .measure{max-width:var(--text)}
+.lpr [hidden]{display:none!important}
+.lpr .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Top bar ---------- */
+.lpr .bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--rule)}
+.lpr .bar .wrap{display:flex;align-items:center;gap:20px;height:52px}
+.lpr .bar .mark{font-family:var(--sans);font-weight:600;font-size:14px;color:var(--ink);white-space:nowrap;text-decoration:none}
+.lpr .bar .mark:hover{color:var(--violet)}
+.lpr .bar nav{flex:1;overflow-x:auto;scrollbar-width:none}
+.lpr .bar nav::-webkit-scrollbar{display:none}
+.lpr .bar nav ol{display:flex;gap:2px;justify-content:flex-end}
+.lpr .bar nav a{display:block;font-family:var(--sans);font-size:13.5px;color:var(--ink-2);text-decoration:none;padding:6px 10px;border-radius:999px;white-space:nowrap}
+.lpr .bar nav a:hover{background:var(--wash);color:var(--ink)}
+.lpr .bar nav a[aria-current="true"]{background:var(--violet-tint);color:var(--violet-deep)}
+.lpr .bar nav a span{color:var(--ink-3);margin-right:5px;font-variant-numeric:tabular-nums}
+.lpr .progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--violet);width:0;transition:width .1s linear}
+
+/* ---------- Hero ---------- */
+.lpr .hero{padding:64px 0 56px}
+.lpr .hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(40px,6.4vw,78px);line-height:1.02;letter-spacing:-.015em;max-width:17ch;font-variation-settings:"opsz" 72}
+.lpr .hero .sub{font-family:var(--sans);font-weight:500;font-size:clamp(18px,2vw,22px);line-height:1.35;color:var(--ink-2);margin-top:18px;max-width:34ch}
+.lpr .meta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:28px;font-family:var(--sans);font-size:14.5px;color:var(--ink-2)}
+.lpr .meta .who{color:var(--ink)}
+.lpr .actions{display:flex;gap:8px;margin-left:auto}
+.lpr .btn{font-family:var(--sans);font-size:14px;font-weight:500;border:1px solid var(--rule-2);background:var(--paper);padding:8px 14px;border-radius:8px;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+.lpr .btn:hover{border-color:var(--ink-3);color:var(--ink)}
+.lpr .btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.lpr .btn.primary:hover{background:var(--violet-deep);border-color:var(--violet-deep);color:#fff}
+.lpr .btn svg{width:15px;height:15px}
+.lpr .lede{font-size:21px;line-height:1.55;max-width:60ch;margin-top:40px;color:var(--ink)}
+
+/* Capital mix (hero figure) */
+.lpr .mix{margin-top:52px;padding-top:28px;border-top:1px solid var(--ink)}
+.lpr .mix-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 24px}
+.lpr .mix-head h2{font-family:var(--sans);font-size:17px;font-weight:600;line-height:1.3}
+.lpr .mix-head p{font-family:var(--sans);font-size:14px;color:var(--ink-2);margin-top:4px}
+.lpr .seg{display:inline-flex;background:var(--wash);border-radius:9px;padding:3px;gap:2px}
+.lpr .seg button{border:0;background:transparent;font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--ink-2);padding:6px 12px;border-radius:7px;white-space:nowrap}
+.lpr .seg button[aria-pressed="true"]{background:var(--paper);color:var(--ink);box-shadow:0 0 0 1px var(--rule-2)}
+.lpr .mix-figs{position:relative;height:74px;margin-top:30px;overflow:hidden}
+.lpr .mix-fig{position:absolute;top:0;padding-left:2px;transition:left .9s cubic-bezier(.6,0,.2,1),opacity .4s}
+.lpr .mix-fig b{display:block;font-family:var(--serif);font-weight:300;font-size:46px;line-height:1;letter-spacing:-.02em}
+.lpr .mix-fig b small{font-size:22px;margin-left:1px}
+.lpr .mix-fig span{display:block;font-family:var(--sans);font-size:13px;color:var(--ink-2);margin-top:6px;white-space:nowrap}
+.lpr .mix-bar{display:flex;gap:2px;height:28px;margin-top:10px}
+.lpr .mix-bar > div{height:100%;border-radius:4px;transition:flex-grow .9s cubic-bezier(.6,0,.2,1);min-width:0;flex-basis:0}
+.lpr .mix-bar > div:focus-visible{outline-offset:3px}
+.lpr .mix-legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-family:var(--sans);font-size:13.5px;color:var(--ink-2)}
+.lpr .mix-legend li{display:flex;align-items:center;gap:7px}
+.lpr .sw{width:10px;height:10px;border-radius:3px;flex:none;display:inline-block}
+.lpr .mix-legend em{font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
+.lpr .mix-note{font-family:var(--sans);font-size:13px;color:var(--ink-3);margin-top:12px}
+.lpr .headline-fact{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.35;font-weight:300;max-width:42ch;margin-top:40px}
+.lpr .headline-fact strong{font-weight:500}
+
+/* ---------- Sections ---------- */
+.lpr section.part{padding:80px 0;border-top:1px solid var(--rule);scroll-margin-top:56px}
+.lpr .lanes .yr-m{display:none;font-size:12.5px;font-weight:600;color:var(--ink-3);margin-bottom:6px}
+.lpr section.part.alt{background:var(--wash);border-top-color:transparent}
+.lpr .part-head{display:grid;grid-template-columns:72px 1fr;gap:0 8px;align-items:start;margin-bottom:28px}
+.lpr .part-num{font-family:var(--sans);font-size:15px;font-weight:600;color:var(--violet);padding-top:12px;font-variant-numeric:tabular-nums}
+.lpr .part-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-.01em;max-width:22ch}
+.lpr .part-body{padding-left:80px}
+.lpr .part-body > * + *{margin-top:22px}
+.lpr .part-body p{max-width:var(--text)}
+.lpr h3.sub-h{font-family:var(--sans);font-size:20px;font-weight:600;line-height:1.3;margin-top:56px;max-width:var(--text)}
+.lpr h3.sub-h + p{margin-top:12px}
+.lpr .kicker-p{font-size:20px;line-height:1.55}
+.lpr .muted{color:var(--ink-2)}
+
+/* In brief */
+.lpr .brief{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;max-width:960px}
+.lpr .brief li{padding:20px 0;border-top:1px solid var(--rule-2)}
+.lpr .brief h3{font-family:var(--sans);font-size:16px;font-weight:600;line-height:1.35;margin-bottom:6px}
+.lpr .brief p{font-size:17px;line-height:1.55;color:var(--ink-2)}
+.lpr blockquote.central{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(22px,2.5vw,27px);line-height:1.4;max-width:40ch;padding-left:22px;border-left:2px solid var(--violet);margin-top:40px!important}
+
+/* Disclosure */
+.lpr details.more{max-width:var(--text);border-top:1px solid var(--rule-2);border-bottom:1px solid var(--rule-2)}
+.lpr details.more + details.more{border-top:0;margin-top:0}
+.lpr details.more summary{font-family:var(--sans);font-size:14.5px;font-weight:500;padding:14px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.lpr details.more summary::-webkit-details-marker{display:none}
+.lpr details.more summary::after{content:"";width:9px;height:9px;border-right:1.5px solid var(--ink-2);border-bottom:1.5px solid var(--ink-2);transform:rotate(45deg) translateY(-3px);transition:transform .2s;flex:none}
+.lpr details.more[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.lpr details.more .inner{padding:2px 0 22px}
+.lpr details.more .inner > * + *{margin-top:14px}
+.lpr details.more .inner p{font-size:17px}
+
+/* Figures */
+.lpr figure.fig{margin-top:40px!important;max-width:var(--wide)}
+.lpr .fig-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin-bottom:18px}
+.lpr .fig-head h4{font-family:var(--sans);font-size:16.5px;font-weight:600;line-height:1.3}
+.lpr .fig-head p{font-family:var(--sans);font-size:13.5px;color:var(--ink-2);margin-top:3px;max-width:62ch}
+.lpr .measure-tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:12px;font-weight:500;color:var(--ink-2);border:1px solid var(--rule-2);border-radius:999px;padding:2px 9px 2px 7px;margin-top:8px;background:var(--paper)}
+.lpr .measure-tag i{width:8px;height:8px;border-radius:2px;background:var(--ink-3);display:inline-block}
+.lpr .chart{position:relative;width:100%}
+.lpr .chart svg{display:block;overflow:visible}
+.lpr .chart text{font-family:var(--sans);font-size:12px;fill:var(--ink-2)}
+.lpr .chart text.val{fill:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.lpr .chart text.lab{fill:var(--ink)}
+.lpr .chart .tick text{font-variant-numeric:tabular-nums}
+.lpr .chart .grid line{stroke:#ECEAF2;stroke-width:1}
+.lpr .chart .base{stroke:#C7C4D4;stroke-width:1}
+.lpr .chart .hit{fill:transparent;cursor:default}
+.lpr .chart [data-tip]{outline:none}
+.lpr .chart [data-tip]:focus-visible .mk,.lpr .chart [data-tip].on .mk{filter:brightness(.88)}
+.lpr .chart .dim{opacity:.28;transition:opacity .25s}
+.lpr .fig-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-top:14px;font-family:var(--sans);font-size:12.5px;color:var(--ink-3)}
+.lpr .fig-foot a{color:var(--ink-2)}
+.lpr .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--sans);font-size:13px;color:var(--ink-2)}
+.lpr .legend li{display:flex;align-items:center;gap:7px}
+.lpr .legend .dot{width:10px;height:10px;border-radius:50%}
+.lpr details.data{margin-top:10px;font-family:var(--sans);font-size:13px}
+.lpr details.data summary{cursor:pointer;color:var(--ink-2);display:inline-block}
+.lpr details.data table{margin-top:10px}
+.lpr table.t{border-collapse:collapse;font-family:var(--sans);font-size:13.5px;width:100%}
+.lpr table.t th,.lpr table.t td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.lpr table.t th{font-weight:600;color:var(--ink);font-size:12.5px}
+.lpr table.t td.n,.lpr table.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+.lpr .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.lpr .two > figure.fig{margin-top:0!important}
+
+/* Tooltip */
+.lpr .tip{position:absolute;z-index:30;pointer-events:none;background:var(--ink);color:#fff;font-family:var(--sans);font-size:13px;line-height:1.4;padding:9px 11px;border-radius:7px;max-width:260px;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s}
+.lpr .tip.show{opacity:1;transform:none}
+.lpr .tip b{font-weight:600;display:block;margin-bottom:2px}
+.lpr .tip .r{display:flex;justify-content:space-between;gap:16px;font-variant-numeric:tabular-nums}
+.lpr .tip .r span:first-child{color:#C9CCD8}
+.lpr .tip .k{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+
+/* Phases */
+.lpr .phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:8px}
+.lpr .phases button{border:0;background:var(--paper);text-align:left;padding:14px 16px 16px;border-top:3px solid var(--rule-2);font-family:var(--sans)}
+.lpr .phases button:hover{border-top-color:var(--ink-3)}
+.lpr .phases button[aria-selected="true"]{border-top-color:var(--violet);background:var(--violet-tint)}
+.lpr .phases .n{font-size:12.5px;font-weight:600;color:var(--violet);font-variant-numeric:tabular-nums}
+.lpr .phases .t{display:block;font-size:15px;font-weight:600;line-height:1.3;margin-top:4px}
+.lpr .phases .y{display:block;font-size:13px;color:var(--ink-2);margin-top:2px}
+.lpr .phase-panel{background:var(--paper);padding:22px 24px;border:1px solid var(--rule);border-top:0;max-width:none!important;margin-top:0!important}
+.lpr .phase-panel p{font-size:17px;max-width:var(--text)}
+
+/* Measures */
+.lpr .measures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:var(--wide)}
+.lpr .measures li{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:16px 16px 18px;font-family:var(--sans)}
+.lpr .measures li i{display:block;width:22px;height:4px;border-radius:2px;margin-bottom:12px}
+.lpr .measures h4{font-size:14.5px;font-weight:600;line-height:1.3}
+.lpr .measures p{font-size:13.5px;line-height:1.45;color:var(--ink-2);margin-top:4px}
+
+/* Mandate dimensions */
+.lpr .dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);max-width:var(--wide)}
+.lpr .dims li{padding:16px 20px 4px 0}
+.lpr .dims li + li{padding-left:20px;border-left:1px solid var(--rule)}
+.lpr .dims b{font-family:var(--sans);font-size:22px;font-weight:600;display:block}
+.lpr .dims span{font-size:16px;color:var(--ink-2);display:block;margin-top:2px;line-height:1.45}
+
+/* Aid ledger */
+.lpr .ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;max-width:var(--wide)}
+.lpr .ledger li{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--rule);font-family:var(--sans);font-size:14.5px}
+.lpr .ledger li b{font-weight:600}
+.lpr .ledger li span{color:var(--ink-2)}
+
+/* Controls */
+.lpr .controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.lpr .chips{display:flex;flex-wrap:wrap;gap:6px}
+.lpr .chips button{border:1px solid var(--rule-2);background:var(--paper);font-family:var(--sans);font-size:13px;font-weight:500;color:var(--ink-2);padding:5px 11px;border-radius:999px}
+.lpr .chips button:hover{border-color:var(--ink-3);color:var(--ink)}
+.lpr .chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.lpr .ctl-label{font-family:var(--sans);font-size:13px;color:var(--ink-3)}
+
+/* DFI explorer (Table 1) */
+.lpr .dfi-list{border-top:1px solid var(--ink);margin-top:14px;max-width:var(--wide)}
+.lpr .dfi-row{border-bottom:1px solid var(--rule)}
+.lpr .dfi-row > button{width:100%;border:0;background:transparent;display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 22px;gap:18px;align-items:center;text-align:left;padding:12px 0;font-family:var(--sans)}
+.lpr .dfi-row > button:hover{background:linear-gradient(90deg,var(--wash),transparent)}
+.lpr .dfi-name b{display:block;font-size:15px;font-weight:600}
+.lpr .dfi-name span{display:block;font-size:12.5px;color:var(--ink-3)}
+.lpr .dfi-meter{display:grid;grid-template-columns:minmax(0,1fr) 56px;gap:12px;align-items:center}
+.lpr .meter{height:8px;border-radius:4px;background:var(--violet-tint);position:relative;overflow:hidden}
+.lpr .meter i{position:absolute;inset:0 auto 0 0;border-radius:4px;background:var(--violet);transition:width .5s}
+.lpr .dfi-meter em{font-style:normal;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.lpr .dfi-basis{grid-column:1/-1;font-size:12.5px;color:var(--ink-3);margin-top:3px}
+.lpr .chev{width:9px;height:9px;border-right:1.5px solid var(--ink-3);border-bottom:1.5px solid var(--ink-3);transform:rotate(45deg);justify-self:center;transition:transform .2s}
+.lpr .dfi-row > button[aria-expanded="true"] .chev{transform:rotate(-135deg)}
+.lpr .dfi-detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 28px;padding:4px 0 20px 0;font-family:var(--sans);font-size:14px}
+.lpr .dfi-detail dt{font-size:12px;color:var(--ink-3);font-weight:500}
+.lpr .dfi-detail dd{margin-top:2px;line-height:1.45}
+.lpr .dfi-detail .note{grid-column:1/-1;font-size:13px;color:var(--ink-2);background:var(--wash);padding:10px 12px;border-radius:6px}
+
+/* Small-share bars */
+.lpr .share-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;max-width:860px;font-family:var(--sans)}
+.lpr .share-bars h5{font-size:14px;font-weight:600}
+.lpr .share-bars p{font-size:13px!important;color:var(--ink-2);margin-top:2px!important}
+.lpr .thin{display:flex;gap:2px;height:8px;margin-top:10px}
+.lpr .thin i{display:block;height:100%;border-radius:4px}
+
+/* Routes + Table 2 */
+.lpr .routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;max-width:var(--wide)}
+.lpr .routes button{border:0;background:var(--paper);text-align:left;padding:16px 18px 18px;font-family:var(--sans);border-top:3px solid var(--rule-2)}
+.lpr .routes button[aria-pressed="true"]{border-top-color:var(--violet);background:var(--violet-tint)}
+.lpr .routes b{display:block;font-size:15px;font-weight:600;line-height:1.3}
+.lpr .routes span{display:block;font-size:13px;color:var(--ink-2);margin-top:5px;line-height:1.45}
+.lpr .routes small{display:block;font-size:12.5px;color:var(--violet-deep);margin-top:8px;font-weight:500}
+.lpr .route-note{font-size:16.5px!important;background:var(--paper);padding:18px 22px;border-left:2px solid var(--violet);max-width:var(--wide)!important}
+.lpr .tscroll{overflow-x:auto;max-width:var(--wide);-webkit-overflow-scrolling:touch}
+.lpr .t2{min-width:760px}
+.lpr .t2 td:first-child{font-weight:600;white-space:nowrap}
+.lpr .t2 tr[hidden]{display:none}
+
+/* Network */
+.lpr .net-wrap{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:32px;align-items:start;max-width:var(--wide)}
+.lpr .net-side{font-family:var(--sans);font-size:14px;position:sticky;top:72px}
+.lpr .net-side h5{font-size:15px;font-weight:600}
+.lpr .net-side p{font-size:14px!important;color:var(--ink-2);margin-top:6px!important;line-height:1.5}
+.lpr .net-side ul{margin-top:10px}
+.lpr .net-side li{padding:5px 0;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between}
+.lpr .chart .node{cursor:pointer}
+.lpr .chart .node rect{fill:var(--paper);stroke:var(--rule-2)}
+.lpr .chart .node.dfi rect{fill:var(--wash)}
+.lpr .chart .node.on rect{stroke:var(--violet);stroke-width:1.5}
+.lpr .chart .node.on text{fill:var(--ink)}
+.lpr .chart path.link{fill:none;stroke:#CFCBE0;stroke-width:1.2;transition:stroke .2s,opacity .2s}
+.lpr .chart path.link.on{stroke:var(--violet);stroke-width:2;opacity:1}
+.lpr .chart.focus path.link:not(.on){opacity:.15}
+.lpr .chart.focus .node:not(.on){opacity:.4}
+
+/* Openings / closings */
+.lpr .lanes{display:grid;grid-template-columns:150px repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);max-width:var(--wide);font-family:var(--sans)}
+.lpr .lanes > div{padding:12px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.lpr .lanes .yr{font-size:13px;font-weight:600;color:var(--ink-2);padding-top:10px}
+.lpr .lanes .ln{font-size:14px;font-weight:600;display:flex;align-items:flex-start;gap:8px;padding-top:22px!important}
+.lpr .lanes .ln i{margin-top:5px}
+.lpr .lanes .ln i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.lpr .ev{font-size:13.5px;line-height:1.45;padding:9px 11px;border-radius:6px;background:var(--paper);border:1px solid var(--rule);margin-bottom:8px}
+.lpr .ev b{display:block;font-weight:600;font-size:13.5px}
+.lpr .ev.open{border-left:3px solid var(--up)}
+.lpr .ev.close{border-left:3px solid var(--down)}
+
+/* Mobiliser list */
+.lpr .mob{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;max-width:var(--wide);font-family:var(--sans)}
+.lpr .mob li{border-top:2px solid var(--ink);padding-top:12px}
+.lpr .mob b{font-size:22px;font-weight:600;display:block;letter-spacing:-.01em}
+.lpr .mob span{display:block;font-size:13.5px;color:var(--ink-2);margin-top:4px;line-height:1.45}
+
+/* Fund timeline */
+.lpr .tl{position:relative;max-width:var(--wide);margin-top:18px}
+.lpr .tl-item{display:grid;grid-template-columns:120px 18px minmax(0,1fr);gap:0 18px;position:relative}
+.lpr .tl-item[hidden]{display:none}
+.lpr .tl-date{font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--ink-2);padding-top:18px;text-align:right}
+.lpr .tl-rail{position:relative}
+.lpr .tl-rail::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--rule-2)}
+.lpr .tl-rail i{position:absolute;left:3px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);z-index:1}
+.lpr .tl-card{padding:14px 0 18px;border-bottom:1px solid var(--rule)}
+.lpr .tl-card h5{font-family:var(--sans);font-size:16px;font-weight:600;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.lpr .tl-card h5 span{font-weight:500;color:var(--ink-2);font-size:14.5px}
+.lpr .tl-card p{font-size:16.5px;color:var(--ink-2);margin-top:4px}
+.lpr .arch-chip{display:inline-block;font-family:var(--sans);font-size:12px;font-weight:500;padding:2px 9px;border-radius:999px;background:var(--wash-2);color:var(--ink-2);margin-top:8px}
+.lpr .tl-break{display:grid;grid-template-columns:120px 18px minmax(0,1fr);gap:0 18px;font-family:var(--sans)}
+.lpr .tl-break .lbl{grid-column:3;margin:14px 0;padding:10px 14px;background:#FCEDEC;border-left:3px solid var(--down);font-size:14px;color:#7A2520;border-radius:0 6px 6px 0}
+.lpr .tl-break .tl-rail::before{background:var(--down)}
+
+/* Quote */
+.lpr .quote{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start;max-width:var(--wide)}
+.lpr .quote blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.4vw,54px);line-height:1.05;letter-spacing:-.015em}
+.lpr .quote cite{display:block;font-family:var(--sans);font-style:normal;font-size:13.5px;color:var(--ink-2);margin-top:16px}
+.lpr .quote p{font-size:17px}
+
+/* Case study */
+.lpr .case{background:var(--violet-tint);border-radius:12px;padding:28px 32px;max-width:var(--wide)!important;display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px}
+.lpr .case h4{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--violet-deep)}
+.lpr .case h5{font-family:var(--serif);font-size:26px;font-weight:400;line-height:1.15;margin-top:4px}
+.lpr .case dl{font-family:var(--sans);font-size:13.5px;margin-top:16px}
+.lpr .case dt{color:var(--ink-3);font-size:12px;margin-top:10px}
+.lpr .case dd{font-weight:600}
+.lpr .case p{font-size:16.5px}
+.lpr .case p + p{margin-top:12px}
+
+/* Archetypes */
+.lpr .arch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);max-width:var(--wide)}
+.lpr .arch > li{padding:20px 22px 22px 0}
+.lpr .arch > li + li{padding-left:22px;border-left:1px solid var(--rule)}
+.lpr .arch h4{font-family:var(--sans);font-size:17px;font-weight:600;line-height:1.3}
+.lpr .arch .firms{font-family:var(--sans);font-size:13.5px;color:var(--violet-deep);margin-top:6px;font-weight:500}
+.lpr .arch dl{margin-top:14px}
+.lpr .arch dt{font-family:var(--sans);font-size:12.5px;color:var(--ink-3);font-weight:500;margin-top:12px}
+.lpr .arch dd{font-size:16px;line-height:1.5;margin-top:2px}
+
+/* Alternatives */
+.lpr .alts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;max-width:var(--wide)}
+.lpr .alt-card{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:20px 22px;display:flex;flex-direction:column}
+.lpr .alt-card h4{font-family:var(--sans);font-size:17px;font-weight:600}
+.lpr .status{display:inline-flex;align-items:center;gap:7px;font-family:var(--sans);font-size:12.5px;font-weight:500;margin-top:8px;color:var(--ink-2)}
+.lpr .status svg{width:14px;height:14px;flex:none}
+.lpr .alt-card .big{font-family:var(--sans);font-size:15px;margin-top:14px;line-height:1.45}
+.lpr .alt-card .big b{font-weight:700}
+.lpr .alt-card p{font-size:15.5px;color:var(--ink-2);margin-top:8px;line-height:1.5}
+.lpr .alt-legend{display:flex;flex-wrap:wrap;gap:8px 22px}
+
+/* Findings */
+.lpr .findings{max-width:820px;counter-reset:f}
+.lpr .finding{border-top:1px solid var(--rule-2)}
+.lpr .finding:last-child{border-bottom:1px solid var(--rule-2)}
+.lpr .finding button{width:100%;border:0;background:transparent;display:grid;grid-template-columns:44px minmax(0,1fr) 20px;gap:12px;align-items:baseline;text-align:left;padding:18px 0}
+.lpr .finding .fn{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--violet);font-variant-numeric:tabular-nums}
+.lpr .finding .ft{font-family:var(--serif);font-size:21px;line-height:1.35}
+.lpr .finding .fb{padding:0 32px 22px 56px}
+.lpr .finding .fb p{font-size:17px;color:var(--ink-2)}
+
+/* Recommendations */
+.lpr .tabs{display:flex;gap:2px;border-bottom:1px solid var(--rule-2);max-width:var(--wide);overflow-x:auto}
+.lpr .tabs button{border:0;background:transparent;font-family:var(--sans);font-size:15px;font-weight:500;color:var(--ink-2);padding:12px 16px;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.lpr .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--violet)}
+.lpr .tabpanel{max-width:var(--text);margin-top:24px!important}
+.lpr .tabpanel[hidden]{display:none}
+.lpr .tabpanel .lead{font-size:20px;line-height:1.5}
+.lpr .tabpanel ol{margin-top:18px}
+.lpr .tabpanel ol li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--rule);font-size:17px}
+.lpr .tabpanel ol li::before{content:counter(r);counter-increment:r;font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--violet);padding-top:3px}
+.lpr .tabpanel ol{counter-reset:r}
+
+/* Conclusion + about */
+.lpr .closing{font-family:var(--serif);font-weight:300;font-size:clamp(24px,3vw,32px);line-height:1.35;max-width:34ch}
+.lpr .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;max-width:var(--wide)}
+.lpr .about h4{font-family:var(--sans);font-size:15px;font-weight:600;margin-bottom:8px}
+.lpr .about p,.lpr .about li{font-size:15.5px;color:var(--ink-2);line-height:1.55}
+.lpr .about ul li{padding-left:16px;position:relative;margin-top:6px}
+.lpr .about ul li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:1.5px;background:var(--ink-3)}
+.lpr ol.refs{counter-reset:ref;font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--ink-2);columns:2;column-gap:40px}
+.lpr ol.refs li{break-inside:avoid;padding:5px 0 5px 30px;position:relative}
+.lpr ol.refs li::before{counter-increment:ref;content:counter(ref);position:absolute;left:0;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.lpr ol.refs a{word-break:break-word}
+.lpr .cite-box{font-family:var(--sans);font-size:14px;background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;line-height:1.5;max-width:var(--wide)}
+.lpr footer.end{padding:28px 0 40px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:13px;color:var(--ink-3)}
+.lpr footer.end .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .lpr .part-head{grid-template-columns:1fr}
+  .lpr .part-num{padding-top:0;margin-bottom:6px}
+  .lpr .part-body{padding-left:0}
+  .lpr .two,.lpr .quote,.lpr .about,.lpr .net-wrap,.lpr .case{grid-template-columns:1fr}
+  .lpr .net-side{position:static}
+  .lpr .measures{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lpr .phases{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lpr .arch{grid-template-columns:1fr}
+  .lpr .arch > li + li{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .lpr .lanes{grid-template-columns:1fr}
+  .lpr .lanes .hd{display:none}
+  .lpr .lanes .yr{border-bottom:0;padding-bottom:0}
+  .lpr .lanes .yr-m{display:block}
+  .lpr .lanes .ln{border-bottom:0;padding-top:20px}
+  .lpr .bar .mark{display:none}
+}
+@media (max-width:640px){
+  .lpr{font-size:17px}
+  .lpr .wrap{padding:0 18px}
+  .lpr .hero{padding:40px 0 40px}
+  .lpr .actions{margin-left:0}
+  .lpr section.part{padding:56px 0}
+  .lpr .brief,.lpr .ledger,.lpr .share-bars,.lpr .dims{grid-template-columns:1fr}
+  .lpr .dims li + li{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .lpr .measures,.lpr .routes{grid-template-columns:1fr}
+  .lpr .ledger li{grid-template-columns:1fr;gap:2px}
+  .lpr .dfi-row > button{grid-template-columns:minmax(0,1fr) 18px;gap:6px 12px}
+  .lpr .dfi-meter{grid-column:1/2}
+  .lpr .dfi-row .chev{grid-row:1;grid-column:2}
+  .lpr .dfi-detail{grid-template-columns:1fr}
+  .lpr .mix-fig b{font-size:34px}
+  .lpr .mix-fig b small{font-size:17px}
+  .lpr .tl-item,.lpr .tl-break{grid-template-columns:18px minmax(0,1fr);gap:0 14px}
+  .lpr .tl-break > div:first-child{display:none}
+  .lpr .tl-break .lbl{grid-column:2}
+  .lpr .tl-date{display:none}
+  .lpr .tl-card .d-m{display:inline}
+  .lpr ol.refs{columns:1}
+  .lpr .finding .fb{padding:0 0 20px 56px}
+  .lpr .case{padding:22px 20px}
+}
+.lpr .tl-card .d-m{display:none;font-family:var(--sans);font-size:12.5px;color:var(--ink-3);font-weight:600;margin-right:6px}
+@media (prefers-reduced-motion:reduce){
+  .lpr *,.lpr *::before,.lpr *::after{transition:none!important;animation:none!important}
+}
+@media print{
+  .lpr .bar,.lpr .controls,.lpr .seg,.lpr .actions{display:none}
+  .lpr section.part{break-inside:avoid-page}
+}
+</style>
+</head>
+<body style="margin:0">
+<div class="lpr" id="lpr" data-pdf="/research/lp-mandates.pdf">
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="/#writing">Emma Ruiters</a>
+    <nav aria-label="Sections">
+      <ol>
+        <li><a href="#lpr-summary"><span>1</span>Summary</a></li>
+        <li><a href="#lpr-context"><span>2</span>Context</a></li>
+        <li><a href="#lpr-dfis"><span>3</span>DFIs</a></li>
+        <li><a href="#lpr-funds"><span>4</span>Funds</a></li>
+        <li><a href="#lpr-alternatives"><span>5</span>Alternatives</a></li>
+        <li><a href="#lpr-findings"><span>6</span>Findings</a></li>
+        <li><a href="#lpr-recommendations"><span>7</span>Recommendations</a></li>
+      </ol>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <h1>The reconfiguration of development finance</h1>
+    <p class="sub">How shifting LP mandates are reshaping African venture capital</p>
+    <div class="meta">
+      <span class="who">Emma Ruiters, Nebiyou Yirga Wolde and Yousef Hesham</span>
+      <span>Dream VC, December 2026</span>
+      <span class="actions">
+        <a class="btn primary" id="lpr-pdf" href="#" hidden download>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8m0 0 3-3m-3 3L5 7M3 13h10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download PDF
+        </a>
+        <button class="btn" type="button" id="lpr-cite-btn">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h6.5"/></svg>
+          <span>Copy citation</span>
+        </button>
+      </span>
+    </div>
+    <p class="lede">Between 2023 and 2026, development finance institutions did not withdraw from African venture capital uniformly. They became more selective, concentrating on a few dedicated programmes and established managers. Fundraising pressure fell unevenly as a result, and the alternatives are not yet ready to fill the gap.</p>
+
+    <section class="mix" aria-labelledby="lpr-mix-title">
+      <div class="mix-head">
+        <div>
+          <h2 id="lpr-mix-title">Who commits capital to African VC funds</h2>
+          <p>Share of identifiable VC fund commitments by investor type, %</p>
+        </div>
+        <div class="seg" role="group" aria-label="Period">
+          <button type="button" data-period="a" aria-pressed="true">2022–2024</button>
+          <button type="button" data-period="b" aria-pressed="false">2025</button>
+        </div>
+      </div>
+      <div class="mix-figs" id="lpr-mix-figs" aria-hidden="true"></div>
+      <div class="mix-bar" id="lpr-mix-bar" role="img" aria-label="Investor mix"></div>
+      <ul class="mix-legend" id="lpr-mix-legend"></ul>
+      <p class="mix-note">Groups combine AVCA's 11 investor categories (institutional: funds of funds, pension funds, insurers, sovereign wealth funds and banks; private wealth: individuals and family offices). Hover or focus a segment for the breakdown. Source: <a href="https://www.avca.africa/data-intelligence/research-publications/2025-venture-capital-in-africa-report/">AVCA (2026)</a>.</p>
+    </section>
+
+    <p class="headline-fact">In 2025, only <strong>six</strong> Africa-focused VC funds reached final close, raising <strong>US$107m</strong> between them: <strong>87%</strong> less than the year before.</p>
+  </div>
+</div>
+
+<!-- ================= 1. SUMMARY ================= -->
+<section class="part alt" id="lpr-summary" aria-labelledby="lpr-h-summary">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">1</span><h2 id="lpr-h-summary">In brief</h2></div>
+    <div class="part-body">
+      <p class="kicker-p">Africa's venture capital ecosystem is entering a fourth phase, defined by changing sources of capital, shifting investor priorities and growing pressure on traditional fundraising models. This report assesses 13 DFIs, with particular attention to BII, DFC, Proparco, FMO and Norfund, alongside domestic African and alternative international capital.</p>
+      <ul class="brief">
+        <li><h3>A reconfiguration, not a withdrawal</h3><p>Official development assistance has contracted, but DFI balance sheets and portfolios are moving in different directions, reflecting different mandates, geographic priorities and investment models.</p></li>
+        <li><h3>Fundraising has weakened sharply</h3><p>Six funds closed in 2025, raising US$107m. The DFI share of commitments fell from 45% over 2022–2024 to 27% in 2025.</p></li>
+        <li><h3>Established managers are better placed</h3><p>Partech Africa, TLcom Capital and Novastar Ventures have raised from DFIs, sovereign and pension funds, corporates and private investors. Emerging and specialist managers that depend on catalytic anchors face tighter constraints.</p></li>
+        <li><h3>Alternatives are not yet substitutes</h3><p>African investors made up 45% of identifiable VC fund commitments in 2025, but their absolute contributions fell. Gulf, Asian and domestic investors differ widely in mandate, risk appetite and preferred instruments.</p></li>
+      </ul>
+      <blockquote class="central">The defining question for Africa's next venture capital phase is whether the ecosystem can move from dependence on a narrow pool of international development investors towards a more sustainable, commercially credible and locally anchored model of fund formation.</blockquote>
+      <details class="more">
+        <summary>Read the full executive summary</summary>
+        <div class="inner">
+          <p>Following rapid expansion between 2020 and 2022, the contraction in global venture funding has coincided with reductions in international development assistance and the reorientation of DFIs towards increasingly differentiated economic, geopolitical and development priorities. These shifts raise important questions about the sustainability of an ecosystem historically reliant on catalytic development capital.</p>
+          <p>This report examines how changing DFI mandates and financing conditions between 2023 and 2026 are reshaping African venture capital fundraising, limited partner (LP) composition and fund manager strategies. It draws on industry data, institutional disclosures and illustrative fund-level cases.</p>
+          <p>The findings point to a significant reconfiguration rather than a uniform withdrawal of development finance. Nevertheless, African venture capital fundraising has weakened considerably: according to AVCA (2026), only six Africa-focused VC funds reached final close in 2025, raising a combined US$107 million, an 87% year-on-year decline.</p>
+          <p>Fund-level evidence suggests that established managers with institutional track records and diversified investor networks are comparatively better positioned. Emerging and specialist fund managers may face greater constraints, particularly where their strategies depend on catalytic anchor commitments that commercial investors remain reluctant to provide.</p>
+          <p>Alternative financing sources offer opportunities but are not yet direct substitutes for development capital. Structural barriers, including limited exit opportunities, institutional investment requirements and insufficient fund track records, continue to constrain capital mobilisation.</p>
+          <p>The central challenge is not simply replacing declining development finance, but building a more diversified and resilient financing architecture. This requires stronger institutional capabilities and LP diversification among fund managers, continued catalytic support for emerging GPs, and reforms that enable greater participation by African institutional investors.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. CONTEXT ================= -->
+<section class="part" id="lpr-context" aria-labelledby="lpr-h-context">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">2</span><h2 id="lpr-h-context">Four phases of African venture capital</h2></div>
+    <div class="part-body">
+      <p>Each phase has been marked by a changing relationship between innovation, international capital and the institutions that support market development. Development institutions have shaped all four, through direct investment, technical assistance, guarantees, first-loss capital and anchor commitments to emerging managers. That catalytic role has also created dependencies. Select a phase to see it on the investment record.</p>
+
+      <div>
+        <div class="phases" role="tablist" aria-label="Phases" id="lpr-phases"></div>
+        <div class="phase-panel" id="lpr-phase-panel" role="tabpanel" aria-live="polite"></div>
+      </div>
+
+      <figure class="fig" id="lpr-fig-deals">
+        <div class="fig-head">
+          <div>
+            <h4>African venture capital investment, 2015–2025</h4>
+            <p id="lpr-deals-sub">Deal value, US$ billion</p>
+            <span class="measure-tag"><i style="background:var(--ink-3)"></i>Startup funding, not fund commitments</span>
+          </div>
+          <div class="seg" role="group" aria-label="Metric" id="lpr-deals-toggle">
+            <button type="button" data-m="value" aria-pressed="true">Deal value</button>
+            <button type="button" data-m="deals" aria-pressed="false">Number of deals</button>
+          </div>
+        </div>
+        <div class="chart" id="lpr-c-deals"></div>
+        <div class="fig-foot"><span>Between 2015 and 2025, deal value grew 875% (US$0.4bn to US$3.9bn) and deal volume 438% (94 to 506 deals).</span><span>Source: <a href="https://www.avca.africa/data-intelligence/research-publications/2025-venture-capital-in-africa-report/">AVCA (2026)</a></span></div>
+      </figure>
+
+      <h3 class="sub-h">Who commits to funds has changed</h3>
+      <p>The DFI share of VC fund commitments fell from 45% across 2022–2024 to 27% in 2025, while corporate investors rose from 7% to 41%. Funds of funds and pension funds, together 28% of commitments in 2022–2024, all but disappeared.</p>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <h4>Investor type, 2022–2024 versus 2025</h4>
+            <p>Share of identifiable VC fund commitments, %. Sorted by change.</p>
+            <span class="measure-tag"><i style="background:var(--violet)"></i>LP commitments to African VC funds</span>
+          </div>
+          <ul class="legend"><li><span class="dot" style="background:var(--earlier)"></span>2022–2024</li><li><span class="dot" style="background:var(--violet)"></span>2025</li></ul>
+        </div>
+        <div class="chart" id="lpr-c-investors"></div>
+        <div class="fig-foot"><span>Shares may not sum to 100 due to rounding.</span><span>Source: <a href="https://www.avca.africa/data-intelligence/research-publications/2025-venture-capital-in-africa-report/">AVCA (2026)</a></span></div>
+      </figure>
+
+      <h3 class="sub-h">More debt, less early-stage equity</h3>
+      <p>Debt grew from around 15% of total startup funding in 2019 to roughly 40% in 2025. This matters because debt is a weak substitute for equity at the earliest stages, where venture funds operate. Seed deals were 38% below their 2022 peak in 2025, and seed funding fell to US$462m.</p>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <h4>Debt versus equity investment in African startups, 2019–2025</h4>
+            <p id="lpr-debt-sub">US$ million</p>
+            <span class="measure-tag"><i style="background:var(--ink-3)"></i>Startup funding, not fund commitments</span>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+            <div class="seg" role="group" aria-label="Scale" id="lpr-debt-toggle">
+              <button type="button" data-m="abs" aria-pressed="true">US$m</button>
+              <button type="button" data-m="pct" aria-pressed="false">Share of total</button>
+            </div>
+            <ul class="legend"><li><span class="sw" style="background:var(--blue)"></span>Debt</li><li><span class="sw" style="background:#8FB2EE"></span>Equity</li></ul>
+          </div>
+        </div>
+        <div class="chart" id="lpr-c-debt"></div>
+        <div class="fig-foot"><span>Kenya, South Africa, Egypt and Nigeria took 72% of total funding in 2025, up from 69% in 2024.</span><span>Source: <a href="https://partechpartners.com/africa-reports/2025-africa-tech-venture-capital-report">Partech (2026)</a></span></div>
+      </figure>
+
+      <h3 class="sub-h">The public retrenchment</h3>
+      <p>This private retrenchment now coincides with a public one. According to the <a href="https://www.developmentaid.org/amp/news-stream/post/206019/international-aid-fell-sharply-in-2025">OECD</a>, aid from donor countries fell 23.1% in real terms in 2025, the steepest annual decline on record, taking ODA back to its 2015 level. As <a href="https://www.chathamhouse.org/node/37478/nojs">Chatham House</a> observes, the cuts are driven by fiscal constraints, defence pressures and, in some cases, ideology.</p>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <h4>How far aid fell</h4>
+            <p>Real-terms change in official development assistance, %</p>
+            <span class="measure-tag"><i style="background:var(--down)"></i>Official development assistance (aid budgets)</span>
+          </div>
+        </div>
+        <div class="chart" id="lpr-c-aid"></div>
+        <div class="fig-foot"><span>US aid accounted for three-quarters of the global decline.</span><span>Sources: OECD (2026); Chatham House (2025)</span></div>
+      </figure>
+      <ul class="ledger">
+        <li><b>United States</b><span>USAID, with an annual budget of US$42.8bn, was closed in 2025 and 83% of US foreign aid contracts were permanently cancelled.</span></li>
+        <li><b>United Kingdom</b><span>Aid to be cut from 0.5% to 0.3% of gross national income by 2027 to fund defence, its lowest level since 1999. Domestic refugee costs made up 20% of UK aid in 2024.</span></li>
+        <li><b>France</b><span>€2bn removed from the 2025 aid budget.</span></li>
+        <li><b>Germany</b><span>A planned cut of more than €900m.</span></li>
+        <li><b>Netherlands</b><span>Intends to save €2.4bn from 2027 to focus on trade, security and migration.</span></li>
+        <li><b>Norway</b><span>The exception: it raised its capital allocation to Norfund in 2025.</span></li>
+      </ul>
+      <p>These cuts can reach venture capital because some DFIs draw on the same development cooperation budgets as aid. <a href="https://www.mynewsdesk.com/swedfund/pressreleases/swedfund-annual-report-2025-investments-drive-jobs-and-growth-in-a-more-uncertain-world">Swedfund</a>, for example, is funded through portfolio reflows and annual capital injections from Sweden's development cooperation budget. When that envelope shrinks, the capital those DFIs can commit as LPs may shrink too.</p>
+      <p>New sources are emerging. AFC has set up a US$100m programme to invest in African tech VC managers, and Impact Fund Denmark's Africa Facility cuts its minimum ticket from DKK 75m to DKK 15m for early-stage investments. AFC's own research identifies at least US$1.17tn of institutional assets across Africa that could, in principle, be mobilised. For founders, the question is who will write the first cheque. For fund managers, it is who will anchor the next fund. For DFIs, it is how mandates designed for an era of expanding aid adapt to one of contraction.</p>
+
+      <h3 class="sub-h">How to read the numbers</h3>
+      <p>The report draws on four measures of capital that are not interchangeable. A DFI may grow its balance sheet while committing less to VC funds, or maintain its fund commitments while aid budgets fall. Each chart on this page is tagged with the measure it shows.</p>
+      <ul class="measures">
+        <li><i style="background:var(--down)"></i><h4>Official development assistance</h4><p>Donor aid budgets.</p></li>
+        <li><i style="background:var(--blue)"></i><h4>DFI balance sheets and portfolios</h4><p>The stock of capital an institution holds.</p></li>
+        <li><i style="background:var(--teal)"></i><h4>Annual DFI financing flows</h4><p>New commitments made in a given year.</p></li>
+        <li><i style="background:var(--violet)"></i><h4>LP commitments to African VC funds</h4><p>The capital that actually reaches fund managers.</p></li>
+      </ul>
+      <p>A DFI's LP mandate is treated as reshaped when one of three things changes:</p>
+      <ul class="dims">
+        <li><b>Who</b><span>Which managers it will back, by stage and track record</span></li>
+        <li><b>What</b><span>What it will back, by sector and geography</span></li>
+        <li><b>How</b><span>Whether it participates as a direct LP, or as a structurer, guarantor or provider of first-loss capital</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. DFIs ================= -->
+<section class="part alt" id="lpr-dfis" aria-labelledby="lpr-h-dfis">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">3</span><h2 id="lpr-h-dfis">A deep dive into DFIs</h2></div>
+    <div class="part-body">
+      <p>Multilateral institutions such as the IFC and EBRD operate at far greater scale than most bilateral DFIs. BII, FMO, Proparco and Norfund have smaller annual volumes but put a greater share of their activity into African markets. African institutions, including AfDB and AFC, invest almost entirely within Africa, although their appetite for early-stage VC differs considerably.</p>
+
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <h4>DFIs, their mandates, finances and Africa exposure</h4>
+            <p>Select an institution for its mandate and focus. Africa shares use different bases (portfolio, new commitments or approvals), so compare with care.</p>
+            <span class="measure-tag"><i style="background:var(--blue)"></i>Mixed: balance sheets, portfolios and annual flows, as labelled</span>
+          </div>
+        </div>
+        <div class="controls">
+          <div class="chips" id="lpr-dfi-filter" role="group" aria-label="Filter by group">
+            <button type="button" data-g="all" aria-pressed="true">All</button>
+            <button type="button" data-g="eu" aria-pressed="false">European bilateral</button>
+            <button type="button" data-g="neb" aria-pressed="false">Non-European bilateral</button>
+            <button type="button" data-g="mul" aria-pressed="false">Multilateral</button>
+            <button type="button" data-g="afr" aria-pressed="false">African</button>
+          </div>
+          <div class="chips" id="lpr-dfi-sort" role="group" aria-label="Sort">
+            <span class="ctl-label">Sort</span>
+            <button type="button" data-s="share" aria-pressed="true">Africa share</button>
+            <button type="button" data-s="name" aria-pressed="false">A to Z</button>
+          </div>
+        </div>
+        <div class="dfi-list" id="lpr-dfi-list"></div>
+        <div class="fig-foot"><span>Values rounded. Financial size is the 2025 figure each institution reports.</span><span>Source: institutional annual reports, 2025–2026</span></div>
+      </figure>
+
+      <h3 class="sub-h">Where DFI money in Africa went, 2016–2026</h3>
+      <p>The team's transaction dataset covers 2,565 deals between 12 DFIs and African countries, worth a combined US$76.6bn. The IFC alone accounts for 53% of that value. Kenya recorded the most deals but ranks fourth by value, reflecting many small tickets.</p>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <h4 id="lpr-where-title">Biggest markets by deal value, US$ million</h4>
+            <p id="lpr-where-sub">Top 15 countries, single-country deals only</p>
+            <span class="measure-tag"><i style="background:var(--teal)"></i>Annual DFI financing flows (deal value)</span>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+            <div class="seg" role="group" aria-label="View" id="lpr-where-toggle">
+              <button type="button" data-v="country" aria-pressed="true">By country</button>
+              <button type="button" data-v="dfi" aria-pressed="false">By DFI</button>
+            </div>
+            <div class="seg" role="group" aria-label="Measure" id="lpr-where-metric" hidden>
+              <button type="button" data-m="value" aria-pressed="true">Value</button>
+              <button type="button" data-m="deals" aria-pressed="false">Deals</button>
+            </div>
+          </div>
+        </div>
+        <div class="chart" id="lpr-c-where"></div>
+        <div class="fig-foot"><span id="lpr-where-note">Multi-country and regional deals are excluded because their amounts cannot be split. 2026 is a partial year.</span><span>Source: team DFI transactions dataset, October 2026</span></div>
+      </figure>
+
+      <div class="two">
+        <figure class="fig">
+          <div class="fig-head">
+            <div>
+              <h4>Combined size of DFIs by group, 2025</h4>
+              <p>US$ billion, indicative</p>
+              <span class="measure-tag"><i style="background:var(--blue)"></i>DFI balance sheets and portfolios</span>
+            </div>
+          </div>
+          <div class="chart" id="lpr-c-groups"></div>
+          <div class="fig-foot"><span>Values approximate, read from the report's chart.</span><span>Source: various, 2026</span></div>
+        </figure>
+        <figure class="fig">
+          <div class="fig-head">
+            <div>
+              <h4>Change in balance sheet or portfolio, 2025</h4>
+              <p>Latest annual change, %</p>
+              <span class="measure-tag"><i style="background:var(--blue)"></i>DFI balance sheets and portfolios</span>
+            </div>
+          </div>
+          <div class="controls" style="margin-bottom:12px">
+            <div class="chips" id="lpr-bs-sort" role="group" aria-label="Order">
+              <button type="button" data-s="group" aria-pressed="true">Grouped</button>
+              <button type="button" data-s="value" aria-pressed="false">By change</button>
+            </div>
+            <ul class="legend"><li><span class="sw" style="background:var(--up)"></span>Growth</li><li><span class="sw" style="background:var(--down)"></span>Contraction</li></ul>
+          </div>
+          <div class="chart" id="lpr-c-bs"></div>
+          <div class="fig-foot"><span>Values approximate, read from the report's chart.</span><span>Source: various, 2026</span></div>
+        </figure>
+      </div>
+      <p>The landscape is adjusting unevenly rather than contracting uniformly. African institutions such as AFC, Afreximbank and Shelter Afrique have expanded strongly; DFC and FMO show contractions, while Norfund and Swedfund grew. But a change in balance sheet is not evidence of a change in VC commitments. A DFI may expand its portfolio while cutting allocations to early-stage funds.</p>
+
+      <h3 class="sub-h">How DFIs reach African venture capital</h3>
+      <p>Profiling 13 DFIs active in African private markets reveals five patterns. Each helps explain why aggregate DFI growth and the fall in DFI commitments to African VC funds can happen at the same time.</p>
+
+      <h3 class="sub-h" style="font-size:17px;margin-top:36px">Venture capital is a small share of DFI activity</h3>
+      <div class="share-bars" id="lpr-share-bars"></div>
+      <p>FinDev Canada has no VC programme, and SIFEM's venture exposure is limited to a few older positions. Because VC is so small a share of most portfolios, a DFI can expand its balance sheet without increasing the capital available to VC managers, and a modest internal reallocation can affect VC more than any change in overall size.</p>
+
+      <h3 class="sub-h" style="font-size:17px;margin-top:36px">Three routes into venture capital</h3>
+      <p>Choose a route to filter the table. For African VC managers, the relevant LP universe is far narrower than headline DFI figures suggest: principally the first group, and selectively the second.</p>
+      <div class="routes" id="lpr-routes" role="group" aria-label="Route into VC"></div>
+      <p class="route-note" id="lpr-route-note"></p>
+      <div class="tscroll">
+        <table class="t t2" id="lpr-t2">
+          <caption class="vh">DFI routes into African venture capital, 2023–2026</caption>
+          <thead><tr><th scope="col">DFI</th><th scope="col">Route into VC</th><th scope="col">Typical VC ticket</th><th scope="col">African VC managers backed (examples)</th><th scope="col">Change, 2023–2026</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="fig-foot" style="max-width:var(--wide)"><span>Source: institutional annual reports, strategy documents and investment announcements, 2023–2026.</span></div>
+
+      <h3 class="sub-h" style="font-size:17px;margin-top:36px">The same DFIs back the same managers</h3>
+      <p>Repeat relationships help explain the resilience of established managers, whose successive funds draw on LPs that already know them. Norfund backs Ventures Platform because the fund can invest earlier than Norfund can directly, building a pipeline of companies such as OmniRetail that Norfund can later back itself. The concentration also creates a correlated risk: when several DFIs reprioritise at once, the same managers can lose several LPs together.</p>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <h4>DFI and fund manager relationships cited in the report</h4>
+            <p>Hover, focus or tap a name to trace its links. Examples only, not a complete map.</p>
+            <span class="measure-tag"><i style="background:var(--violet)"></i>LP commitments to African VC funds</span>
+          </div>
+        </div>
+        <div class="net-wrap">
+          <div class="chart" id="lpr-c-net"></div>
+          <aside class="net-side" id="lpr-net-side" aria-live="polite"></aside>
+        </div>
+      </figure>
+
+      <h3 class="sub-h" style="font-size:17px;margin-top:36px">Windows opened as others closed</h3>
+      <p>Between 2023 and 2026, DFI engagement with venture capital changed through a series of openings and closings rather than a uniform retreat.</p>
+      <div class="lanes" id="lpr-lanes"></div>
+      <p>Currency movements added pressure. BII recorded a loss after tax of £469.6m in 2025, driven mainly by foreign exchange losses, and Finnfund and Swedfund also reported losses linked to the weaker US dollar. These losses do not alter mandates directly, but they reduce the headroom for the riskiest asset classes, of which early-stage VC is one.</p>
+
+      <h3 class="sub-h" style="font-size:17px;margin-top:36px">From LP to mobiliser</h3>
+      <p>DFIs increasingly mobilise other investors' capital rather than acting solely as LPs. For fund managers, a DFI may now appear as the structurer of a blended vehicle, or as the provider of a guarantee or first-loss tranche.</p>
+      <ul class="mob">
+        <li><b>€1.13</b><span>Private capital Proparco raised for every euro it invested in 2025</span></li>
+        <li><b>£9bn</b><span>New capital for Africa targeted by BII's 2026–2031 strategy, nearly £5bn from BII itself</span></li>
+        <li><b>50%+</b><span>Finnfund's target share of financing from private capital by 2030; it issued nearly €200m of bonds in 2025</span></li>
+        <li><b>5 pension funds</b><span>Brought into emerging markets by Impact Fund Denmark's Growth Markets Impact Fund, with a 6% preferred return and an EU-backed loss guarantee</span></li>
+        <li><b>US$70m</b><span>Growth Investment Partners Zambia, an SME platform set up by Swedfund, BII and Zambia's National Pension Scheme Authority</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. FUNDS ================= -->
+<section class="part" id="lpr-funds" aria-labelledby="lpr-h-funds">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">4</span><h2 id="lpr-h-funds">What changing DFIs mean for African funds</h2></div>
+    <div class="part-body">
+      <p>Capital deployment into African startups showed signs of stabilising in 2025, but fundraising at fund level fell much further. The examples below fall into two groups: funds closed between 2022 and 2024, before the 2025 aid cuts, and funds raised in 2025 and 2026 under changed conditions. Even the second group only shows managers that succeeded in closing. With six final closes in 2025, many others did not, and their experience is not yet in public data.</p>
+      <div class="controls">
+        <div class="chips" id="lpr-tl-filter" role="group" aria-label="Filter by archetype">
+          <button type="button" data-a="all" aria-pressed="true">All funds</button>
+          <button type="button" data-a="est" aria-pressed="false">Established institutional</button>
+          <button type="button" data-a="spec" aria-pressed="false">Emerging or specialist</button>
+          <button type="button" data-a="alt" aria-pressed="false">Alternative capital</button>
+        </div>
+      </div>
+      <div class="tl" id="lpr-tl"></div>
+
+      <h3 class="sub-h">What fund managers are saying</h3>
+      <div class="quote">
+        <div>
+          <blockquote>“From the exit backwards”</blockquote>
+          <cite>How Firm A, a pan-African VC fund, now assesses every investment, considering potential acquirers from the outset. Anonymous interview.</cite>
+        </div>
+        <div>
+          <p>Firm A's mandate has not changed since 2023, but its process has become considerably more selective. Its representative described a tension: DFIs remain essential, but their growing preference for managers with demonstrated exits, governance standards and financial performance risks concentrating capital among a small group of funds and markets. That could disadvantage Francophone Africa, North Africa and women-led businesses, despite their potential. Follow-on financing is a particular constraint.</p>
+          <p style="margin-top:14px">Public interviews point the same way. Norrsken22 stresses sustainable unit economics and locally informed valuations; LoftyInc Capital, patient early-stage investment; P1 Ventures, globally scalable businesses beyond the established hubs. Oxano Capital highlights agriculture, manufacturing and agro-processing, and TLG Capital structured private credit.</p>
+        </div>
+      </div>
+
+      <div class="case">
+        <div>
+          <h4>Case study</h4>
+          <h5>Africa Jobs Fund</h5>
+          <dl>
+            <dt>Launched</dt><dd>May 2026, within Renaissance Philanthropy</dd>
+            <dt>Mobilisation target</dt><dd>US$100m, philanthropic and commercial</dd>
+            <dt>First 100 days</dt><dd>9 investments, 4 institutional funders</dd>
+          </dl>
+        </div>
+        <div>
+          <p>The Africa Jobs Fund (AJF) supports high-productivity employment across Africa, focusing on export manufacturing and international labour mobility. Unlike traditional VC funds, it deploys catalytic, concessional financing, principally through debt and revenue-based instruments, absorbing early-stage risks that commercial investors are unwilling to take and recycling repayments into new opportunities.</p>
+          <p>It does not directly replace DFI commitments to African VC managers, but it shows how combining philanthropic risk tolerance with commercial discipline can address financing gaps. It also raises the question of whether similar vehicles could complement VC in sectors where equity is poorly suited to business models and capital needs.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-h">Three fundraising archetypes</h3>
+      <p>The evidence reveals a growing distinction between managers able to diversify their institutional LP bases and those whose fundraising depends on catalytic or mandate-specific capital.</p>
+      <ul class="arch">
+        <li>
+          <h4>Established institutional managers</h4>
+          <p class="firms">Partech, Novastar, TLcom</p>
+          <dl>
+            <dt>Strategy</dt><dd>Scale and institutional credibility.</dd>
+            <dt>How they raise</dt><dd>Sizeable successor funds that combine longstanding DFI relationships with new institutional and commercial LPs. Track records, maturity and global networks attract larger commitments.</dd>
+            <dt>Where they are exposed</dt><dd>Several of the same DFIs sit in their LP bases, so simultaneous reprioritisation can remove several LPs at once.</dd>
+          </dl>
+        </li>
+        <li>
+          <h4>Emerging or specialist managers</h4>
+          <p class="firms">Aruwa, Janngo, Saviu</p>
+          <dl>
+            <dt>Strategy</dt><dd>Differentiation and mandate alignment.</dd>
+            <dt>How they raise</dt><dd>A blend of DFI, commercial and philanthropic capital, drawn by distinctive investment theses.</dd>
+            <dt>Where they are exposed</dt><dd>Fundraising remains vulnerable to shifts in institutional priorities and investor mandates.</dd>
+          </dl>
+        </li>
+        <li>
+          <h4>Alternative capital models</h4>
+          <p class="firms">Norrsken22; potentially Enza, Future Africa and the Africa Jobs Fund</p>
+          <dl>
+            <dt>Strategy</dt><dd>Diversification beyond traditional LPs.</dd>
+            <dt>How they raise</dt><dd>Founders, family offices, private wealth and blended finance.</dd>
+            <dt>Where they are exposed</dt><dd>Flexible, but they vary in scalability and in their ability to replace institutional commitments.</dd>
+          </dl>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. ALTERNATIVES ================= -->
+<section class="part alt" id="lpr-alternatives" aria-labelledby="lpr-h-alt">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">5</span><h2 id="lpr-h-alt">Domestic and alternative sources of capital</h2></div>
+    <div class="part-body">
+      <p>The geographic diversity of investment in Africa is growing, but that is not the same as capital available for African venture fund formation. The question is which investors have the mandate, risk appetite and institutional capacity to make sustained commitments to African fund managers.</p>
+      <ul class="alt-legend legend" id="lpr-alt-legend"></ul>
+      <div class="alts" id="lpr-alts"></div>
+      <p>In the near term, alternative capital is more likely to complement than replace development finance, particularly for emerging managers and early-stage strategies where catalytic investment remains critical.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. FINDINGS ================= -->
+<section class="part" id="lpr-findings" aria-labelledby="lpr-h-findings">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">6</span><h2 id="lpr-h-findings">Five findings</h2></div>
+    <div class="part-body">
+      <div class="findings" id="lpr-findings-list"></div>
+      <p>Together, these suggest that Africa's fourth venture capital phase will be defined by greater investor selectivity, differentiation between fund managers and the gradual emergence of a more diversified, although not yet self-sustaining, financing ecosystem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7. RECOMMENDATIONS ================= -->
+<section class="part alt" id="lpr-recommendations" aria-labelledby="lpr-h-recs">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">7</span><h2 id="lpr-h-recs">Recommendations</h2></div>
+    <div class="part-body">
+      <p>Three groups will shape the next phase of African venture capital fund formation.</p>
+      <div class="tabs" role="tablist" aria-label="Audience" id="lpr-rec-tabs">
+        <button type="button" role="tab" id="lpr-tab-gp" aria-controls="lpr-panel-gp" aria-selected="true">General partners</button>
+        <button type="button" role="tab" id="lpr-tab-dfi" aria-controls="lpr-panel-dfi" aria-selected="false" tabindex="-1">Development finance institutions</button>
+        <button type="button" role="tab" id="lpr-tab-reg" aria-controls="lpr-panel-reg" aria-selected="false" tabindex="-1">African regulators</button>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="lpr-panel-gp" aria-labelledby="lpr-tab-gp">
+        <p class="lead">Reduce dependence on a small set of DFI relationships before it becomes a constraint.</p>
+        <ol>
+          <li><span>Managers raising a second or third fund should diversify their LP base early, combining DFI anchors with corporates, family offices and regional institutions, as Partech Africa, TLcom Capital and Novastar Ventures have done.</span></li>
+          <li><span>Emerging managers should match fund size and ticket structure to the DFI programmes that invest at their stage, such as IFC Startup Catalyst, FMO's Ventures Program, BII's venture strategy, Proparco's FISEA facility and Impact Fund Denmark's Africa Facility, rather than approaching DFIs as a single category.</span></li>
+          <li><span>All managers should build evidence on realised exits and currency management early, since DFIs and commercial LPs increasingly apply these criteria.</span></li>
+          <li><span>Be prepared to raise within blended structures in which a DFI provides a guarantee or first-loss tranche rather than a conventional commitment.</span></li>
+        </ol>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="lpr-panel-dfi" aria-labelledby="lpr-tab-dfi" hidden>
+        <p class="lead">Protect the entry points, coordinate the exits and widen the pool.</p>
+        <ol>
+          <li><span>Protect dedicated windows for first-time and emerging managers, since these programmes are the main entry point for managers outside the established group.</span></li>
+          <li><span>Because the same DFIs repeatedly back the same managers, coordinate portfolio reviews so that simultaneous reprioritisation does not leave individual managers losing several LPs at once.</span></li>
+          <li><span>Expand the use of guarantees and first-loss capital to bring African pension funds and insurers into venture capital, building on models such as Growth Investment Partners Zambia.</span></li>
+          <li><span>Publish fund-level commitment data so that managers and policymakers can track how mandates are changing.</span></li>
+        </ol>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="lpr-panel-reg" aria-labelledby="lpr-tab-reg" hidden>
+        <p class="lead">Widen the pool of domestic capital that can reach venture funds.</p>
+        <ol>
+          <li><span>Permit pension and insurance allocations to private capital within prudent limits.</span></li>
+          <li><span>Support local funds of funds that pool institutional capital and select managers on investors' behalf.</span></li>
+          <li><span>Address foreign-exchange and capital-repatriation constraints, lowering the risk premium that international and domestic LPs attach to African funds.</span></li>
+        </ol>
+        <p style="margin-top:16px" class="muted">These measures would not replace development finance in the near term, but they would reduce the ecosystem's exposure to changes in the priorities of any single group of investors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8. CONCLUSION ================= -->
+<section class="part" id="lpr-conclusion" aria-labelledby="lpr-h-conc">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num">8</span><h2 id="lpr-h-conc">Conclusion</h2></div>
+    <div class="part-body">
+      <p class="closing">The sustainability of Africa's venture capital ecosystem will depend on its ability to translate two decades of entrepreneurial growth into a resilient, locally anchored and institutionally mature financing industry.</p>
+      <p>DFIs remain critical to fund formation, but shifting mandates and tighter financing conditions are exposing the vulnerabilities of an industry dependent on a narrow pool of institutional investors. African institutional investors and alternative international partners offer diversification, but have not yet replaced the catalytic function of DFIs. The next phase must therefore focus not on eliminating development finance, but on reducing excessive dependence on it, through stronger domestic capital markets, diversified LP relationships and more adaptable investment structures.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="part alt" id="lpr-about" aria-labelledby="lpr-h-about">
+  <div class="wrap">
+    <div class="part-head"><span class="part-num" aria-hidden="true"></span><h2 id="lpr-h-about">About this research</h2></div>
+    <div class="part-body">
+      <div class="about">
+        <div>
+          <h4>Methodology</h4>
+          <p>A mixed-methods approach covering 2023 to 2026:</p>
+          <ul>
+            <li>Quantitative analysis of public datasets from AVCA, Partech Africa and other industry sources on investment, fund formation, LP commitments and investor composition.</li>
+            <li>Desk research on the mandates, strategies and allocations of 13 DFIs, using annual reports, strategy documents, investment disclosures and fund close announcements.</li>
+            <li>One anonymous semi-structured interview with a representative of a pan-African VC fund, supplemented by publicly available long-form interviews with GPs, treated as secondary sources.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Limitations</h4>
+          <p>Reporting methodologies vary, individual LP commitments are rarely disclosed and the interview sample is small. The research identifies indicative trends and practical lessons rather than definitive causal relationships.</p>
+          <h4 style="margin-top:22px">Literature</h4>
+          <p>Jaiyeola (2026) documents the fall in the DFI share of commitments; GIZ (2025) identifies exits, FX mismatches and first-time manager finance as constraints; the OECD (2025) highlights the underused potential of African pension funds and insurers. Together they reveal a paradox: African VC must reduce its dependence on development finance just as alternative institutional capital remains underdeveloped.</p>
+        </div>
+      </div>
+      <details class="more" style="max-width:var(--wide);margin-top:36px">
+        <summary>Bibliography (67 sources)</summary>
+        <div class="inner"><ol class="refs" id="lpr-refs"></ol></div>
+      </details>
+      <div>
+        <h4 class="sans" style="font-size:15px;font-weight:600;margin:28px 0 8px">Cite this report</h4>
+        <p class="cite-box" id="lpr-cite">Ruiters, E., Yirga Wolde, N. and Hesham, Y. (2026) <i>The Reconfiguration of Development Finance: How Shifting LP Mandates Are Reshaping African Venture Capital</i>. Dream VC, December.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="end"><div class="wrap"><span>Emma Ruiters, Nebiyou Yirga Wolde and Yousef Hesham for Dream VC, December 2026</span><span>Interactive edition of the report</span></div></footer>
+
+<div class="tip" id="lpr-tip" role="tooltip" aria-hidden="true"></div>
+</div>
+<script>
+(function(){
+"use strict";
+/* =====================================================================
+   DATA
+   Values marked APPROX were read from the paper's chart images and are
+   accurate to roughly one gridline step. Swap in source data if available.
+   ===================================================================== */
+var D = {};
+
+D.mixGroups = [
+  {k:"dfi",  name:"DFIs",          color:"var(--violet)", a:45, b:27, parts:[["Development finance institutions",45,27]]},
+  {k:"inst", name:"Institutional", color:"var(--teal)",   a:31, b:7,  parts:[["Funds of funds",18,3],["Pension funds",10,0],["Banks",1,4],["Insurance companies",1,0],["Sovereign wealth funds",1,0]]},
+  {k:"pw",   name:"Private wealth",color:"var(--blue)",   a:17, b:24, parts:[["Private individuals",5,15],["Family offices",12,9]]},
+  {k:"corp", name:"Corporates",    color:"var(--amber)",  a:7,  b:41, parts:[["Corporate investors",7,41]]},
+  {k:"oth",  name:"Other",         color:"var(--other)",  a:3,  b:1,  parts:[["Foundations",1,1],["Other",2,0]]}
+];
+
+D.investors = [ /* AVCA (2026), exact */
+  ["Corporate investors",7,41],["Development finance institutions",45,27],["Private individuals",5,15],
+  ["Family offices",12,9],["Banks",1,4],["Funds of funds",18,3],["Foundations",1,1],["Pension funds",10,0],
+  ["Insurance companies",1,0],["Sovereign wealth funds",1,0],["Other",2,0]
+];
+
+D.years = [2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025];
+/* 2015 and 2025 stated in the text; 2016 to 2024 APPROX from the AVCA chart */
+D.dealValue = [0.4,0.6,0.3,0.7,1.5,1.1,5.2,6.6,4.6,3.6,3.9];
+D.dealCount = [94,97,102,113,139,319,647,853,596,487,506];
+
+/* Partech (2026). APPROX from chart, US$m; shares consistent with text (about 15% in 2019, about 40% in 2025) */
+D.debtEq = [[2019,340,2020],[2020,600,1440],[2021,740,5250],[2022,1530,4930],[2023,1190,2290],[2024,990,2240],[2025,1630,2420]];
+
+D.aid = [
+  ["Total ODA from donor countries, 2025",23.1,false],
+  ["Bilateral aid to sub-Saharan Africa, 2025",26.3,false],
+  ["US aid, 2025",56.9,false],
+  ["Further decline in aid projected for 2026",5.8,true]
+];
+
+D.phases = [
+  {t:"Proof of concept", y:"2007", from:0, to:-1,
+   p:"The launch of M-Pesa in Kenya in 2007 showed that African markets could produce innovative solutions to structural economic challenges, drawing attention from policymakers, development institutions and private investors. The partnership between the UK's Department for International Development, Vodafone and Safaricom showed the catalytic role development finance and public-private collaboration could play where commercial investment was limited. This phase predates the chart."},
+  {t:"Institutionalisation", y:"2010s", from:2015, to:2019,
+   p:"Technology hubs, accelerators, angel networks and early-stage VC funds proliferated, backed by development partners, philanthropic capital, international investors and a growing base of African entrepreneurs. Fintech became especially important, building on mobile money and addressing persistent gaps in financial inclusion. A recognisable venture capital industry took shape, with dedicated fund managers and a growing pipeline of businesses."},
+  {t:"Boom and correction", y:"2020–2022", from:2020, to:2022,
+   p:"Low global interest rates, abundant liquidity and international appetite for technology propelled startup funding to unprecedented levels, centred on four regional ecosystems: Egypt, Nigeria, Kenya and South Africa. Investment peaked in 2022, before rising rates and a reassessment of valuations brought a sharp slowdown. The correction exposed dependence on foreign capital, limited exits and the difficulty of raising successor funds."},
+  {t:"Reconfiguration", y:"2023 onwards", from:2023, to:2025,
+   p:"Geopolitical competition, the reallocation of budgets from aid to defence, fiscal pressure and a more transactional approach to international economic relationships are reshaping DFI mandates and investment decisions. At the same time, the contraction of international venture funding has renewed attention on African institutional investors, family offices, corporates, sovereign vehicles and other alternative sources of capital."}
+];
+
+D.dfis = [
+  {n:"BII", full:"British International Investment, UK", g:"eu", size:"£6.64bn investment portfolio", share:59, basis:"59% of 2025 new commitments", mandate:"Jobs, productive growth, climate, gender and private capital mobilisation", focus:"Africa, South Asia and selected other markets"},
+  {n:"DFC", full:"US International Development Finance Corporation", g:"neb", size:"US$43.4bn portfolio exposure", share:25, basis:"25% of portfolio exposure (Africa only, FY2025)", mandate:"Private investment, US strategic interests, critical minerals and infrastructure", focus:"Eligible developing countries globally, including Africa", note:"Uses reported Africa exposure of US$10.8bn against a US$43.4bn portfolio at the end of fiscal 2025. A further US$3.3bn in the Middle East and North Africa is excluded."},
+  {n:"Proparco", full:"France", g:"eu", size:"€2.5bn new financing in 2025", share:37, basis:"37% of 2025 new financing", mandate:"Private enterprise, climate, inclusion and economic resilience", focus:"Africa, Asia, Latin America and other developing markets"},
+  {n:"JICA", full:"Japan International Cooperation Agency", g:"neb", size:"¥18.37 trillion Finance and Investment Account assets", share:2.6, basis:"2.6% of new finance and investment commitments; 41.8% of grant aid", mandate:"Sustainable economic development, infrastructure, industrialisation, poverty reduction, climate resilience and private-sector investment", focus:"Developing countries globally, particularly Asia and Africa; expanding African startup and impact investment through TICAD initiatives"},
+  {n:"FMO", full:"Netherlands", g:"eu", size:"€15.3bn committed portfolio", share:30, basis:"30% of committed portfolio", mandate:"Financial inclusion, energy and agribusiness", focus:"Africa, Asia, Europe and Central Asia, and Latin America", note:"FMO's apparent contraction is partly currency-related. Its portfolio moved from €15.47bn to €15.31bn in 2025, and FMO states that US dollar depreciation substantially affected its euro-reported figures."},
+  {n:"Norfund", full:"Norway", g:"eu", size:"NOK45.5bn committed portfolio", share:63, basis:"63% of committed portfolio", mandate:"Jobs, poverty reduction, renewable energy and financial inclusion", focus:"Mainly sub-Saharan Africa, alongside Asia and Latin America"},
+  {n:"IFC", full:"International Finance Corporation, World Bank Group", g:"mul", size:"US$90.2bn committed investment portfolio", share:22, basis:"Approx. 22% of portfolio exposure", mandate:"Private sector investment, market development and mobilisation", focus:"Global developing economies"},
+  {n:"DEG", full:"Germany", g:"eu", size:"€11.7bn portfolio", share:26, basis:"26%, Africa and MENA combined", mandate:"SMEs, financial institutions, climate and private enterprise", focus:"Africa, MENA, Asia, Latin America and Europe"},
+  {n:"Swedfund", full:"Sweden", g:"eu", size:"Approx. SEK14bn portfolio", share:67, plus:true, basis:"Over two-thirds of investments in sub-Saharan Africa", mandate:"Poverty reduction, jobs, climate and gender", focus:"Africa and selected developing economies, including Ukraine"},
+  {n:"Finnfund", full:"Finland", g:"eu", size:"€857m investment portfolio", share:58, basis:"58% of 2025 investment decisions by value", mandate:"Climate, digital infrastructure and sustainable enterprises", focus:"Africa and Asia"},
+  {n:"BIO", full:"Belgium", g:"eu", size:"Approx. €1.03bn signed portfolio", share:55, basis:"55% of 2025 approvals", mandate:"Enterprise development, employment and poverty reduction", focus:"Africa, Asia, Latin America and Ukraine"},
+  {n:"SIFEM", full:"Switzerland", g:"eu", size:"US$1.14bn active commitments", share:40, basis:"40% of active commitments (2025)", mandate:"Private sector development, jobs, climate and gender", focus:"Africa, Asia, Latin America and emerging European markets"},
+  {n:"AfDB", full:"African Development Bank", g:"afr", size:"US$66bn total assets (2025)", share:100, basis:"100% geographically mandated to Africa", mandate:"Sustainable development, regional integration and private capital mobilisation", focus:"African regional member countries"},
+  {n:"EIB Global", full:"European Union", g:"mul", size:"Over €9bn new financing in 2025", share:34, basis:"Approx. 34% of 2025 new financing", mandate:"Global Gateway, climate, SMEs and infrastructure", focus:"EU partner countries, including Africa"},
+  {n:"EBRD", full:"European Bank for Reconstruction and Development", g:"mul", size:"€16.8bn annual bank investment", share:11, basis:"Approx. 11% of 2025 new investments attributable to African countries", mandate:"Market development, private enterprise and green transition", focus:"North Africa; expanding into sub-Saharan Africa", note:"An estimate based on investment in Egypt, Morocco and Tunisia within the SEMED region plus new sub-Saharan activity, rather than a separately published Africa share."},
+  {n:"AFC", full:"Africa Finance Corporation, African multilateral", g:"afr", size:"US$19.23bn total assets", share:100, basis:"Africa-focused mandate (effectively 100% geographically)", mandate:"Infrastructure, industrialisation, energy and transport", focus:"African member and investment countries", note:"AFC's May 2026 allocation of up to US$100m to technology fund managers shows an Africa-based institution expanding into VC while some established development partners face tighter funding conditions."}
+];
+D.groupNames = {eu:"European bilateral", neb:"Non-European bilateral", mul:"Multilateral", afr:"African"};
+
+/* Team transaction dataset, exact labels from the report's infographic (US$m) */
+D.countries = [["South Africa",10511,179],["Egypt",6495,151],["Nigeria",5225,158],["Kenya",4424,213],["Mozambique",2173],["Côte d'Ivoire",2170],["Ghana",2060],["Morocco",1885],["Senegal",1864],["Ethiopia",1845],["Tanzania",1483],["Gabon",1205],["Sierra Leone",1064],["Angola",928],["Guinea",819]];
+D.dfiDeals = [["IFC",40381,700],["DFC",12350,297],["BII",10064,399],["FMO",4907,383],["KfW DEG",2348,78],["Norfund",2225,171],["IFU",1006,56],["Proparco",940,64,"Understated: 342 of Proparco's African deals have no year and are left out."],["Swedfund",924,100],["BIO",621,116],["Finnfund",505,58],["SIFEM",363,30]];
+
+/* APPROX from chart, US$bn */
+D.groups = [["European bilateral (EDFI)",65],["Non-European bilateral",56],["Multilateral",180],["African continental and sub-regional",91],["African guarantee and insurance",11],["African national",16]];
+
+/* APPROX from chart, %. FMO uses the exact figures in the report's footnote. */
+D.bs = [
+  ["AFC",33,"afr"],["Afreximbank",21,"afr"],["EBID",21,"afr"],["Shelter Afrique",13,"afr"],["BOAD",9,"afr"],["BDEAC",7,"afr"],["ATIDI",3,"afr"],["IDC",-8,"afr"],["DBSA",2,"afr"],["DBG",4,"afr"],
+  ["DFC",-11,"int"],["FMO",-1,"int"],["DEG",1,"int"],["Norfund",5,"int"],["Swedfund",8,"int"],["Finnfund",-3,"int"],["SIFEM",15,"int"],["OeEB",-3,"int"],["MIGA",6,"int"]
+];
+
+D.routes = [
+  {k:"ded", t:"Dedicated venture programmes", s:"Own budgets, ticket sizes and teams", who:"IFC, BII, Proparco, FMO, DEG, Impact Fund Denmark",
+   note:"IFC Startup Catalyst invests US$4–6m in accelerators and pre-seed to pre-Series A funds, often as their first institutional investor, and has committed to 12 African vehicles since 2017. FMO's Ventures Program committed €158.7m in 2020–2024, 60% of it in Africa, and a second €200m programme began investing in October 2024. BII's venture strategy manages US$460m, roughly 40% in Africa, through commitments of US$1–10m. Proparco reaches startups through Choose Africa and FISEA."},
+  {k:"gen", t:"Generalist fund investors", s:"Reach VC as part of broader fund programmes", who:"Norfund, BIO, Swedfund",
+   note:"BIO holds €504m in fund commitments, and Norfund holds NOK 7.2bn in its Scalable Enterprises area. VC is one part of a wider fund programme rather than a ring-fenced budget."},
+  {k:"big", t:"Large-ticket PE, infrastructure and direct", s:"Little or no early-stage VC", who:"DFC, FinDev Canada, Finnfund, SIFEM",
+   note:"In 2024 the DFC committed US$40m each to Amethis Fund III and the Helios CLEAR Fund, and made direct technology investments such as US$50m of equity in Cassava Technologies. FinDev Canada has no VC programme, and SIFEM's 2025 African commitments went to mid-market private equity and private credit."}
+];
+D.t2 = [
+  ["IFC","ded","Dedicated: Startup Catalyst; Venture Capital Platform","US$4–6m (Startup Catalyst)","Flat6Labs, Antler East Africa, Ventures Platform, Janngo, P1 Ventures, LoftyInc","New Startup Catalyst commitments in 2024–2026"],
+  ["DFC","big","Large-ticket funds and direct finance","US$13–40m (mostly PE)","Amethis III, Helios CLEAR (PE rather than VC)","Mandate reframed around US security and critical minerals; program funds cut"],
+  ["BII","ded","Dedicated VC strategy and Scale-Up co-investment","US$1–10m","Novastar, TLcom TIDE Africa, Sawari Ventures","2026–2031 strategy: £9bn mobilisation, 25% LDCs, 40% climate"],
+  ["Proparco / FISEA","ded","Dedicated, through Choose Africa","US$3–7m (funds); €0.5–3m (direct)","20+ PE and VC funds, including ARAF","Start-up continuum and first-loss tranches in 2023–2027 strategy"],
+  ["FMO","ded","Dedicated: FMO Ventures Program I and II","US$10m (TIDE Africa II)","TLcom TIDE Africa II, Breega Africa Seed I, LoftyInc","Second programme of €200m from October 2024"],
+  ["Norfund","gen","Generalist, through Scalable Enterprises","US$6m (Ventures Platform)","Novastar I–III, Antler East Africa, Katapult Africa, Ventures Platform","Capital allocation raised to NOK 4.9bn; Ukraine fund"],
+  ["Finnfund","big","Growth equity funds; mostly direct loans","US$15m (Metier III, growth equity)","None in early-stage VC","Shift to bonds and private capital; first self-managed fund"],
+  ["BIO","gen","Generalist fund investor","US$5–7m","TLcom TIDE Africa I and II, Cathay AfricInvest Innovation Fund","Record approvals in 2025; 45% Africa floor in 2024–2028 contract"],
+  ["SIFEM","big","Funds only; VC through legacy positions","Not active in VC","Cathay AfricInvest, Novastar II, Capital North Africa Venture Fund","2025 commitments to mid-market PE and credit"],
+  ["FinDev Canada","big","No VC programme; PE, infrastructure and lending","Not active in VC","None (direct: M-KOPA)","Commitments up 54% in 2024; 2X gender focus"],
+  ["Swedfund","gen","Generalist, through Sustainable Enterprises","US$10m","Novastar III, TLcom TIDE Africa II","SEK 1.8bn capital contribution, with climate and Ukraine earmarks"],
+  ["DEG","ded","Dedicated PE and VC division; Up-Scaling (direct)","€15m (Partech Africa II); €0.5–0.75m (Up-Scaling)","Partech Africa II","Up-Scaling closed to new investments in 2025"],
+  ["Impact Fund Denmark","ded","New VC initiative and Africa Facility","About DKK 15m minimum (Africa Facility)","None in Africa yet (first VC deal in Latin America)","VC initiative launched 2024; Africa Facility 2025"]
+];
+
+/* Relationships cited in the report (section 3 text and Table 2) */
+D.links = [
+  ["BII","Novastar Ventures"],["Norfund","Novastar Ventures"],["Swedfund","Novastar Ventures"],["SIFEM","Novastar Ventures"],
+  ["BII","TLcom TIDE Africa"],["BIO","TLcom TIDE Africa"],["FMO","TLcom TIDE Africa"],["Swedfund","TLcom TIDE Africa"],
+  ["DEG","Partech Africa II"],["KfW","Partech Africa II"],["EIB","Partech Africa II"],["IFC","Partech Africa II"],["FMO","Partech Africa II"],["BII","Partech Africa II"],["Proparco","Partech Africa II"],
+  ["IFC","Ventures Platform"],["Norfund","Ventures Platform"],["IFC","LoftyInc"],["FMO","LoftyInc"],
+  ["IFC","Antler East Africa"],["Norfund","Antler East Africa"],["IFC","Flat6Labs"],["IFC","Janngo"],["IFC","P1 Ventures"],
+  ["BII","Sawari Ventures"],["FMO","Breega Africa Seed I"],["Norfund","Katapult Africa"],
+  ["BIO","Cathay AfricInvest"],["SIFEM","Cathay AfricInvest"],["SIFEM","Capital North Africa VF"],["Proparco","ARAF"]
+];
+
+D.lanes = {
+  open:{
+    2024:[["FMO Ventures Program II","A €200m programme, investing from October 2024"],["Impact Fund Denmark VC initiative","DKK 140m venture capital initiative"],["IFC Startup Catalyst","New commitments through 2024–2026"]],
+    2025:[["Impact Fund Denmark Africa Facility","DKK 115m early-stage window, minimum tickets of about DKK 15m"],["Norfund capital increase","Norway raised its allocation from NOK 2.9bn to NOK 4.9bn"]],
+    2026:[["AFC technology fund programme","Up to US$100m for Africa-focused technology fund managers, approved May 2026"],["BII 2026–2031 strategy","£9bn of new capital for Africa targeted, nearly £5bn from BII"]]
+  },
+  close:{
+    2024:[["Norfund Ukraine fund","Launched December 2024, a competing priority"]],
+    2025:[["DEG Up-Scaling","Stopped new investments after a decade financing early-stage African fintech and greentech"],["DFC fiscal 2026 budget request","Reframed around foreign policy, security, critical minerals and infrastructure; program funds cut from US$740m to US$573m"],["Swedfund Ukraine earmark","Up to SEK 500m of its 2025 capital contribution"],["SIFEM","2025 African commitments went to mid-market PE and private credit"]],
+    2026:[]
+  }
+};
+
+D.funds = [
+  {d:"2022", m:"Algebra Ventures", s:"US$100m Fund II", a:null, p:"Egyptian institutional and regional family-office participation, but continuing material DFI support. A first close, not a confirmed final close."},
+  {d:"Nov 2023", m:"Norrsken22", s:"US$205m debut fund", a:"alt", p:"An unusually strong role for technology founders as LPs; a relevant model for mobilising private wealth."},
+  {d:"Feb 2024", m:"Partech Africa", s:"€280m Africa II", a:"est", p:"Institutional diversification into US and Middle Eastern pension and sovereign funds, alongside DFIs."},
+  {d:"Apr 2024", m:"TLcom Capital", s:"US$154m TIDE Africa II", a:"est", p:"More than doubled its previous fund, retaining DFIs while attracting corporates and foundations."},
+  {d:"Oct 2024", m:"Janngo Capital", s:"US$78m Fund II", a:"spec", p:"A gender-lens strategy attracting development institutions alongside private investors."},
+  {brk:true},
+  {d:"2025", m:"Saviu Ventures", s:"€25m second close of Saviu II", a:"spec", p:"DFI-backed fundraising complemented by strategic corporate capital."},
+  {d:"Apr 2025", m:"Aruwa Capital", s:"US$35m towards a US$40m Fund II target", a:"spec", p:"A mix of DFIs, foundations, family offices and high-net-worth individuals."},
+  {d:"Mar 2026", m:"Novastar Ventures", s:"US$147m Fund III, final close", a:"est", p:"40% larger than Fund II. Expansion into pan-African investing, with Japanese institutions and commercial investors joining established DFI backers."}
+];
+D.archNames = {est:"Established institutional", spec:"Emerging or specialist", alt:"Alternative capital model"};
+
+D.altStatus = {
+  lp:{t:"Investing as LPs in African VC funds"},
+  ind:{t:"Invests directly or as a manager, not as an LP"},
+  lim:{t:"Little documented LP activity in African VC"}
+};
+D.alts = [
+  {h:"African domestic investors", st:"lp", big:"<b>45%</b> of identifiable VC fund commitments in 2025, up from 23% in 2022–2024", p:"The rise came mainly from African DFIs and corporates rather than pension funds, and absolute contributions fell. Across broader private capital, commitments from African pension funds, insurers and corporates rose from US$171m to US$639m in 2024, while DFIs remained the largest source at 42%. Differing risk appetites, liquidity needs and limited evidence of realised VC returns still constrain mobilisation."},
+  {h:"Gulf Cooperation Council", st:"lp", big:"<b>Mubadala</b> and <b>Dubai Future District Fund</b> invested in Partech Africa II in 2024", p:"Saudi Venture Capital committed to Global Ventures III, which invests across Saudi Arabia, MENA and sub-Saharan Africa. Gulf institutions often pursue commercial returns alongside domestic strategic objectives, which may favour established managers, larger vehicles and cross-regional strategies over smaller, Africa-only emerging funds."},
+  {h:"China", st:"ind", big:"<b>US$40m</b> PalmPay round led by Transsion in 2019", p:"Transsion-backed Future Hub, set up in 2019, has invested in Termii and Carry1st. Corporate capital often arrives with distribution networks, technology infrastructure and partnerships, but these direct investments do not translate into LP commitments to independent African managers."},
+  {h:"India", st:"ind", big:"<b>About US$500m</b> under management at Aavishkaar Capital, across seven equity funds", p:"Aavishkaar has expanded from India into emerging Asia and sub-Saharan Africa. Rather than a new source of Indian LP capital, it shows how African managers could position themselves within broader emerging-market strategies."},
+  {h:"Türkiye", st:"lim", big:"<b>US$97.5bn</b> across 2,039 construction projects in Africa, plus US$2.3bn of business investment (August 2025)", p:"Its fund-of-funds industry, including US$34.5m committed to ten funds through the Türkiye Development Fund by end-2025, remains oriented towards Turkish companies and managers."},
+  {h:"Brazil", st:"lim", big:"<b>R$8.2bn</b> committed by BNDES across 54 investment and credit funds at end-2024", p:"These include dedicated venture and seed vehicles, but investment requirements direct capital predominantly towards Brazilian enterprises."},
+  {h:"Russia", st:"lim", big:"<b>Energy and extractives</b>, industrial cooperation and state-linked projects dominate", p:"There is limited documented evidence of Russian participation as an LP in African venture capital funds."}
+];
+
+D.findings = [
+  ["Development finance is being reconfigured, not uniformly cut","International aid budgets have declined, but DFI financial trajectories diverge, with African institutions expanding comparatively strongly. Capital for venture funds depends increasingly on institution-specific mandates, investment priorities and risk appetites rather than aggregate DFI financial capacity."],
+  ["Fundraising has contracted sharply, and unevenly","Established GPs, including Partech Africa, TLcom Capital and Novastar Ventures, have secured substantial successor funds through diversified LP relationships. Emerging and specialist managers remain more exposed to the availability of catalytic commitments, potentially reinforcing disparities in access. The institution-level evidence and the primary interview point the same way: a small group of DFIs repeatedly backs the same established managers, and DFIs increasingly favour managers with demonstrated exits and governance standards."],
+  ["LP diversification is rising, but it is not independence from DFIs","African investors represented 45% of identifiable VC fund commitments in 2025, although their absolute contributions declined. Much of this came from African DFIs and corporates rather than pension funds and insurers, whose mobilisation remains constrained by institutional and market barriers."],
+  ["Alternative international investors are differentiated, not interchangeable","Gulf institutions have shown an appetite for established African fund managers, while Chinese and other Asian investors often pursue direct commercial and strategic investments. These channels can complement DFI-backed fundraising but do not necessarily replace institutional LP commitments."],
+  ["Resilience will require structural adaptation","Greater diversification of LP bases, improved institutional readiness, locally anchored vehicles and alternative financing instruments could reduce dependence on individual investors. Development finance remains particularly important where commercial capital is least accessible, notably for emerging managers and early-stage strategies."]
+];
+
+/* Bibliography: [text, url, accessed] */
+D.refs = [
+["Aavishkaar Capital (n.d.) Our Offerings.","https://aavishkaarcapital.in/our-offerings/","18 October 2026"],
+["African Development Bank Group (AfDB) (2026) 2025 Financial Report.","https://www.afdb.org/sites/default/files/documents/publications/afdb_financial_report_2025_en.pdf","3 December 2026"],
+["Africa Finance Corporation (AFC) (2026a) ‘Africa Finance Corporation FY2025 results showcase landmark project closings and investment expansion’.","https://www.africafc.org/news-and-insights/news/africa-finance-corporation-fy2025-results-showcase-landmark-project-closings-and-investment-expansion","18 October 2026"],
+["Africa Finance Corporation (AFC) (2026b) ‘Africa Finance Corporation approves US$100 million commitment to Africa-focused technology fund managers to accelerate Africa’s digital industrialisation’, 18 May.","https://www.africafc.org/news-and-insights/news/africa-finance-corporation-approves-us-100-million-commitment-to-africa-focused-technology-fund-managers-to-accelerate-africas-digital-industrialisation","18 October 2026"],
+["Africa Jobs Fund (2026) About the Africa Jobs Fund.","https://africajobsfund.com/about","18 October 2026"],
+["Africa Private Equity News (2026) ‘British International Investment targets £9 billion of new capital for Africa’, 30 April.","https://www.africaprivateequitynews.com/p/british-international-investment-4eb",""],
+["African Development Bank Group (AfDB) (2026) Annual Report 2025.","https://www.afdb.org/en/annualreport","18 October 2026"],
+["African Private Capital Association (AVCA) (2025a) 2024 African Private Capital Activity Report.","https://www.avca.africa/data-intelligence/research-publications/2024-african-private-capital-activity-report/","18 October 2026"],
+["African Private Capital Association (AVCA) (2025b) 2024 Venture Capital in Africa Report.","https://www.avca.africa/data-intelligence/research-publications/2024-venture-capital-in-africa-report/","18 October 2026"],
+["African Private Capital Association (AVCA) (2026) 2025 Venture Capital in Africa Report.","https://www.avca.africa/data-intelligence/research-publications/2025-venture-capital-in-africa-report/","18 October 2026"],
+["Algebra Ventures (2022) ‘Algebra Ventures closes $100M second fund’.","https://algebraventures.com/story/algebra-ventures-closes-100m-second-fund/","18 October 2026"],
+["Aruwa Capital Management (2025) ‘Aruwa Capital raises $35m, hits 90% of fund target at second close’, 28 April.","https://aruwacapital.com/news/aruwa-capital-raises-usd35m-hits-90-of-fund-target-at-second-close/","18 October 2026"],
+["BIO (2026) ‘2025 Annual Report: Scaling Impact Where It Matters Most’, 15 June.","https://www.bio-invest.be/en/news/2025-annual-report-scaling-impact-where-it-matters-most","18 October 2026"],
+["BNDES (2025) Annual Report 2024. Brazilian Development Bank.","https://www.bndes.gov.br/hotsites/Relatorio_Anual_2024/BNDES-Annual-report-2024.pdf","18 October 2026"],
+["Bright, J. (2019) ‘PalmPay launches in Nigeria on $40M round led by China’s Transsion’, TechCrunch, 12 November.","https://techcrunch.com/2019/11/12/palmpay-launches-in-nigeria-on-40m-round-led-by-chinas-transsion/","18 October 2026"],
+["British International Investment (BII) (2022) Productive, Sustainable and Inclusive Investment: 2022–2026 Technical Strategy.","https://assets.bii.co.uk/wp-content/uploads/2022/01/06170001/2022-2026-technical-strategy-2.pdf","18 October 2026"],
+["British International Investment (BII) (2026a) Annual Review 2025: Investments.","https://ar2025.bii.co.uk/investments/","18 October 2026"],
+["British International Investment (BII) (2026b) Annual Report and Accounts 2025. London: British International Investment.","",""],
+["British International Investment (BII) (n.d.-a) ‘How DFIs create impact in venture capital’.","https://www.bii.co.uk/en/news-insight/research/how-dfis-create-impact-in-venture-capital/","12 October 2026"],
+["British International Investment (BII) (n.d.-b) Technology and Telecoms.","https://www.bii.co.uk/en/partner-with-us/sector-expertise/technology-and-telecoms/","12 October 2026"],
+["British International Investment (BII) and Japan International Cooperation Agency (JICA) (2025) UK–Japan Collaboration for Innovation in Africa: Mapping Japanese Investment Activity in the African Venture Capital Ecosystem. Briter.","",""],
+["DEG (2023) ‘DEG: EUR 15 million for African tech fund’, press release, 8 February.","https://www.deginvest.de",""],
+["DEG (2026) Business Year 2025.","https://www.deginvest.de/Unsere-Investitionen/Business-year-2025/","18 October 2026"],
+["DEG (n.d.) Up-Scaling: Scaling Innovative Business Models.","https://www.deginvest.de","20 October 2026"],
+["European Bank for Reconstruction and Development (EBRD) (2026) Annual Review 2025.","https://www.ebrd.com/home/news-and-events/publications/annual-review/annual-review-2025.html","18 October 2026"],
+["European Investment Bank (EIB) (2026) ‘EIB Global invests more than €3 billion in Africa in 2025’, 24 February.","https://www.eib.org/en/press/all/2026-070-eib-global-invests-more-than-eur3-billion-in-africa-in-2025","18 October 2026"],
+["FinDev Canada (2025a) ‘FinDev Canada commits €20 million to Amethis Fund III to support mid-sized enterprises in Sub-Saharan Africa’, 13 May.","https://www.findevcanada.ca",""],
+["FinDev Canada (2025b) Supporting Development through the Private Sector [Fact sheet].","",""],
+["FinDev Canada (2025c) 2024 Annual Report.","",""],
+["Finnfund (2026) Annual Report 2025.","https://www.finnfund.fi/en/finnfund/finnfund-annual-report-2025/","18 October 2026"],
+["FMO (2024a) ‘FMO continues to support the African venture capital ecosystem through USD 10 mln investment in TIDE Africa II’, 26 April.","",""],
+["FMO (2024b) FMO Ventures Program Review and Outlook.","",""],
+["FMO (2026) Annual Report 2025.","https://annualreport.fmo.nl/2025","18 October 2026"],
+["Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) (2025) Innovative Capital Mobilisation in Africa (ICAMA): Action Research on Barriers, Opportunities and Investment Vehicles to Mobilise More Capital for Start-ups and Growth Firms in Africa. November.","https://www.giz.de/sites/default/files/media/document/2026-03/giz2025-en-icama-action-research-african-vc-market.pdf","18 October 2026"],
+["Impact Fund Denmark (2026) Annual Report 2025.","",""],
+["International Finance Corporation (IFC) (2025) IFC Annual Management’s Discussion and Analysis and Financial Statements, FY2025.","https://www.ifc.org/content/dam/ifc/doc/2025/FY25-IFC-Annual-MD-A-and-FS.pdf","18 October 2026"],
+["International Finance Corporation (IFC) (2026) IFC Startup Catalyst.","https://www.ifc.org/en/what-we-do/sector-expertise/venture-capital/startup-catalyst","11 October 2026"],
+["Jaiyeola, T. (2026) ‘Development capital financed Africa’s venture boom. It’s now slowing’, TechCabal, 23 February.","https://techcabal.com/2026/02/23/development-capital-financed-africas-venture-boom-its-now-slowing/","18 October 2026"],
+["Janngo Capital (2024) ‘Janngo Capital has reached the final close of its oversubscribed $78 million fund, marking Africa’s largest gender-equal tech VC fund’, 30 October.","https://www.janngo.com/janngo-capital-has-reached-the-final-close-of-its-oversubscribed-78-million-fund-marking-africas-largest-gender-equal-tech-vc-fund/","18 October 2026"],
+["Japan International Cooperation Agency (JICA) (2025) Annual Report 2025.","https://www.jica.go.jp/english/about/disc/report/","18 October 2026"],
+["Kene-Okafor, T. (2020) ‘An insight into how Chinese VC firm, Future Hub, invests in African startups’, Techpoint Africa, 24 August.","https://techpoint.africa/insight/how-future-hub-invests/","18 October 2026"],
+["Ministry of Foreign Affairs of Denmark (n.d.) IFU Africa Facility 2025–2030 [Draft programme document].","",""],
+["Mubadala Investment Company (2024) ‘Mubadala and Bpifrance invest in Partech Africa II, the largest technology venture capital fund in Africa’, 6 March.","https://www.mubadala.com/en/news/mubadala-and-bpifrance-invest-in-partech-africa-ii","18 October 2026"],
+["Norfund (2026a) Annual Report 2025.","https://www.norfund.no/wp-content/uploads/2026/06/Annual-report-Norfund-2025-final-.pdf","18 October 2026"],
+["Norfund (2026b) ‘Investing in West Africa’s next wave of startups’, 4 June.","https://www.norfund.no",""],
+["Norrsken22 (2023) ‘Norrsken22’s tech growth fund closes over target at $205m, in major boost for exceptional African tech entrepreneurs’, 3 November.","https://www.norfund.no/wp-content/uploads/2023/11/Norrsken22-Final-close-press-release.pdf","18 October 2026"],
+["Organisation for Economic Co-operation and Development (OECD) (2025) Africa Capital Markets Report 2025. OECD Capital Market Series. Paris: OECD Publishing.","https://doi.org/10.1787/7d26e1d3-en","18 October 2026"],
+["Organisation for Economic Co-operation and Development (OECD) (2026) ODA Projections for 2026 and the Near-term: Implications for Vulnerable Countries and Sectors. OECD Policy Briefs, No. 59. Paris: OECD Publishing.","https://doi.org/10.1787/d7c74fa2-en","18 October 2026"],
+["Partech (2024) ‘Partech Africa II Fund reaches final close at hard cap above $300 million, expands team and portfolio’, 19 February.","https://partechpartners.com/news/partech-africa-ii-fund-reaches-final-close-at-hard-cap-above-300-million-expands-team-and-portfolio","18 October 2026"],
+["Partech (2026) 2025 Africa Tech Venture Capital Report.","https://partechpartners.com/africa-reports/2025-africa-tech-venture-capital-report","18 October 2026"],
+["Proparco (2025) ‘Proparco soutient la deuxième clôture du fonds Saviu II aux côtés de Triple Jump et le groupe Axian’, 7 February.","https://proparco.fr/fr/actualites/proparco-soutient-la-deuxieme-cloture-du-fonds-saviu-ii-aux-cotes-de-triple-jump-et-le","18 October 2026"],
+["Proparco (2026) ‘In 2025, Proparco signed over €2.5 billion worth of projects, building on the record momentum of 2024’, 23 April.","https://www.proparco.fr/en/news/2025-proparco-signed-over-eu25-billion-worth-projects-building-record-momentum-2024","18 October 2026"],
+["Proparco (n.d.) Choose Africa: The French Initiative to Promote African Entrepreneurship.","https://www.proparco.fr/en/choose-africa-french-initiative-promote-african-entrepreneurship","16 October 2026"],
+["Puri, J. and O’Sullivan, O. (2025) Rethinking UK Aid Policy in an Era of Global Funding Cuts: How the UK Can Respond to Emerging Security and Geopolitical Risks. London: Chatham House.","https://doi.org/10.55317/9781784136611","18 October 2026"],
+["Saudi Press Agency (2025) ‘Saudi Venture Capital invests in venture capital fund by Global Ventures’, 1 January.","https://www.spa.gov.sa/en/N2236324","18 October 2026"],
+["SIFEM (2026) Business & Financial Report 2025.","https://www.sifem.ch",""],
+["Swedfund (2025) ‘Swedfund invests in African climate tech and innovation’, press release, 27 May.","https://www.swedfund.se/en",""],
+["Swedfund (2026) ‘Swedfund Annual Report 2025: Investments drive jobs and growth in a more uncertain world’, 1 April.","https://www.swedfund.se/en/about-swedfund/news/swedfund-annual-report-2025-investments-drive-jobs-and-growth-in-a-more-uncertain-world","18 October 2026"],
+["TLcom Capital (2024) ‘TLcom closes Africa’s largest early-stage VC fund at $154 million’.","https://www.tlcomcapital.com/perspectives/tlcom-closes-africas-largest-early-stage-vc-fund-at-154-million","18 October 2026"],
+["Türkiye Ministry of Trade (2025) ‘Ticaret Bakanı Bolat, 13. Dünya Sektörler Arası İşbirliği Forumu’nda Konuştu’, 13 August.","https://ticaret.gov.tr/haberler/ticaret-bakani-bolat-13-dunya-sektorler-arasi-isbirligi-forumunda-konustu","18 October 2026"],
+["UK Parliament (2026) ‘British International Investment: 2026 to 2031 Strategy’, Hansard, House of Commons, 23 April.","https://hansard.parliament.uk/commons/2026-04-23/debates/26042329000009/BritishInternationalInvestment2026To2031Strategy","18 October 2026"],
+["US International Development Finance Corporation (DFC) (2025a) FY2025 Annual Management Report.","https://www.dfc.gov/sites/default/files/media/documents/DFC%20Annual%20Management%20Report%20-%20FY%202025.pdf","18 October 2026"],
+["US International Development Finance Corporation (DFC) (2025b) FY 2026 Congressional Budget Justification.","",""],
+["US International Development Finance Corporation (DFC) (2025c) 2024 Annual Report.","",""],
+["US International Development Finance Corporation (DFC) (2026) ‘DFC Board approves new investments, bolstering regional stability, economic prosperity, and critical mineral supply chains’, 20 February.","https://www.dfc.gov/media/press-releases/dfc-board-approves-new-investments-bolstering-regional-stability-economic","18 October 2026"],
+["Vodafone Group (2022) ‘M-Pesa: Africa’s leading fintech platform marks 15 years of transforming lives’.","https://www.vodafone.com/news/newsroom/people/mpesa-marks-15-years","18 October 2026"],
+["World Bank Group (2026) The World Bank Group Annual Report 2026: Investing in People, Investing in Prosperity. World Bank.","",""]
+];
+
+/* =====================================================================
+   HELPERS
+   ===================================================================== */
+var root = document.getElementById("lpr");
+if(!root) return;
+var NS = "http://www.w3.org/2000/svg";
+function $(sel, ctx){ return (ctx||root).querySelector(sel); }
+function $$(sel, ctx){ return Array.prototype.slice.call((ctx||root).querySelectorAll(sel)); }
+function h(tag, attrs, html){
+  var e = document.createElement(tag);
+  if(attrs) for(var k in attrs){ if(attrs[k]!==null && attrs[k]!==undefined) e.setAttribute(k, attrs[k]); }
+  if(html!==undefined) e.innerHTML = html;
+  return e;
+}
+function s(tag, attrs, parent){
+  var e = document.createElementNS(NS, tag);
+  if(attrs) for(var k in attrs){ if(attrs[k]!==null && attrs[k]!==undefined) e.setAttribute(k, attrs[k]); }
+  if(parent) parent.appendChild(e);
+  return e;
+}
+function txt(parent, x, y, str, attrs){
+  var a = attrs||{}; a.x = x; a.y = y;
+  var t = s("text", a, parent); t.textContent = str; return t;
+}
+function fmt(n, d){ return Number(n).toLocaleString("en-GB", {minimumFractionDigits:d||0, maximumFractionDigits:d||0}); }
+function minus(n, d){ return (n<0 ? "−" : "") + fmt(Math.abs(n), d); }
+function signed(n, d){ return (n>0 ? "+" : n<0 ? "−" : "") + fmt(Math.abs(n), d); }
+function cssVar(name){ return getComputedStyle(root).getPropertyValue(name).trim(); }
+function col(v){ return v.indexOf("var(")===0 ? cssVar(v.slice(4,-1)) : v; }
+function niceMax(v, steps){
+  var raw = v/steps, mag = Math.pow(10, Math.floor(Math.log10(raw))), f = raw/mag;
+  var nf = f<=1?1 : f<=2?2 : f<=2.5?2.5 : f<=5?5 : 10;
+  return nf*mag*steps;
+}
+/* bar with a 4px rounded data end; square at the baseline */
+function barPath(x, y, w, hgt, dir){
+  if(hgt<=0 || w<=0) return "";
+  var r;
+  if(dir==="up"){ r=Math.min(4, w/2, hgt);
+    return "M"+x+","+(y+hgt)+"V"+(y+r)+"Q"+x+","+y+" "+(x+r)+","+y+"H"+(x+w-r)+"Q"+(x+w)+","+y+" "+(x+w)+","+(y+r)+"V"+(y+hgt)+"Z"; }
+  if(dir==="right"){ r=Math.min(4, hgt/2, w);
+    return "M"+x+","+y+"H"+(x+w-r)+"Q"+(x+w)+","+y+" "+(x+w)+","+(y+r)+"V"+(y+hgt-r)+"Q"+(x+w)+","+(y+hgt)+" "+(x+w-r)+","+(y+hgt)+"H"+x+"Z"; }
+  if(dir==="left"){ r=Math.min(4, hgt/2, w);
+    return "M"+(x+w)+","+y+"H"+(x+r)+"Q"+x+","+y+" "+x+","+(y+r)+"V"+(y+hgt-r)+"Q"+x+","+(y+hgt)+" "+(x+r)+","+(y+hgt)+"H"+(x+w)+"Z"; }
+  return "M"+x+","+y+"h"+w+"v"+hgt+"h"+(-w)+"Z";
+}
+function tipRows(rows){
+  return rows.map(function(r){ return '<span class="r"><span>'+(r[2]?'<i class="k" style="background:'+r[2]+'"></i>':'')+r[0]+'</span><span>'+r[1]+'</span></span>'; }).join("");
+}
+function setTip(el, html, label){
+  el._tip = html; el.setAttribute("data-tip",""); el.setAttribute("tabindex","0");
+  if(label) el.setAttribute("aria-label", label);
+}
+function dataTable(container, head, rows){
+  var d = h("details",{class:"data"}); d.appendChild(h("summary",null,"Show data table"));
+  var t = h("table",{class:"t"}); var th = "<thead><tr>"+head.map(function(c,i){return '<th scope="col"'+(i?' class="n"':'')+'>'+c+'</th>';}).join("")+"</tr></thead><tbody>";
+  rows.forEach(function(r){ th += "<tr>"+r.map(function(c,i){return (i?'<td class="n">':'<td>')+c+'</td>';}).join("")+"</tr>"; });
+  t.innerHTML = th+"</tbody>"; d.appendChild(t);
+  var old = container.parentNode.querySelector("details.data"); if(old) old.remove();
+  container.parentNode.insertBefore(d, container.nextSibling);
+}
+function pressGroup(group, attr, cb){
+  $$("button", group).forEach(function(b){
+    b.addEventListener("click", function(){
+      $$("button", group).forEach(function(x){ x.setAttribute("aria-pressed", x===b ? "true":"false"); });
+      cb(b.getAttribute(attr));
+    });
+  });
+}
+var renderers = [];
+function responsive(el, fn){
+  var last = 0;
+  function run(force){ var w = Math.round(el.clientWidth); if(w && (force || w!==last)){ last = w; fn(w); } }
+  renderers.push(run);
+  if(window.ResizeObserver){ new ResizeObserver(function(){ run(false); }).observe(el); }
+  run(true);
+  return function(){ run(true); };
+}
+
+/* =====================================================================
+   TOOLTIP
+   ===================================================================== */
+var tip = $("#lpr-tip"), tipOn = null;
+function showTip(el){
+  if(!el || !el._tip) return;
+  if(tipOn && tipOn!==el) tipOn.classList.remove("on");
+  tipOn = el; el.classList.add("on");
+  tip.innerHTML = el._tip; tip.classList.add("show");
+  var anchor = el.querySelector(".mk") || el;
+  var r = anchor.getBoundingClientRect(), R = root.getBoundingClientRect();
+  var tw = tip.offsetWidth, th = tip.offsetHeight;
+  var left = r.left - R.left + r.width/2 - tw/2;
+  left = Math.max(8, Math.min(left, R.width - tw - 8));
+  var top = r.top - R.top - th - 10;
+  if(r.top - th - 10 < 56) top = r.bottom - R.top + 10;
+  tip.style.left = left+"px"; tip.style.top = top+"px";
+}
+function hideTip(){ tip.classList.remove("show"); if(tipOn){ tipOn.classList.remove("on"); tipOn = null; } }
+root.addEventListener("pointerover", function(e){ var t = e.target.closest && e.target.closest("[data-tip]"); if(t) showTip(t); });
+root.addEventListener("pointerout", function(e){ var t = e.target.closest && e.target.closest("[data-tip]"); if(t && !t.contains(e.relatedTarget)) hideTip(); });
+root.addEventListener("focusin", function(e){ var t = e.target.closest && e.target.closest("[data-tip]"); if(t) showTip(t); });
+root.addEventListener("focusout", function(e){ if(e.target.closest && e.target.closest("[data-tip]")) hideTip(); });
+document.addEventListener("pointerdown", function(e){ if(!(e.target.closest && e.target.closest("[data-tip]"))) hideTip(); });
+window.addEventListener("scroll", hideTip, {passive:true});
+
+/* =====================================================================
+   HERO: capital mix
+   ===================================================================== */
+(function(){
+  var bar = $("#lpr-mix-bar"), figs = $("#lpr-mix-figs"), legend = $("#lpr-mix-legend");
+  var period = "a";
+  D.mixGroups.forEach(function(g){
+    var seg = h("div",{style:"background:"+g.color});
+    g.el = seg; bar.appendChild(seg);
+    var f = h("div",{class:"mix-fig"}); g.fig = f; figs.appendChild(f);
+    var li = h("li"); g.li = li; legend.appendChild(li);
+  });
+  function update(p){
+    period = p;
+    var total = D.mixGroups.reduce(function(a,g){ return a + g[p]; }, 0);
+    D.mixGroups.forEach(function(g){
+      var v = g[p];
+      g.el.style.flexGrow = Math.max(v, 0.0001);
+      var other = p==="a" ? "b" : "a", lbl = p==="a" ? "2022–2024" : "2025", olbl = p==="a" ? "2025" : "2022–2024";
+      var rows = g.parts.map(function(pt){ return [pt[0], (p==="a"?pt[1]:pt[2])+"%"]; });
+      setTip(g.el, "<b>"+g.name+", "+lbl+": "+v+"%</b>"+(g.parts.length>1?tipRows(rows):"")+'<span class="r" style="margin-top:4px"><span>'+olbl+'</span><span>'+g[other]+'%</span></span>', g.name+" "+v+"% in "+lbl);
+      g.fig.innerHTML = "<b>"+v+"<small>%</small></b><span>"+g.name+"</span>";
+      g.li.innerHTML = '<span class="sw" style="background:'+g.color+'"></span>'+g.name+' <em>'+g.a+'% to '+g.b+'%</em>';
+    });
+    $$(".seg button[data-period]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-period")===p ? "true":"false"); });
+    bar.setAttribute("aria-label", "Investor mix, "+(p==="a"?"2022–2024":"2025")+": "+D.mixGroups.map(function(g){return g.name+" "+g[p]+"%";}).join(", "));
+    placeFigs(total);
+  }
+  function placeFigs(total){
+    var W = bar.clientWidth, x = 0, gap = 2, n = D.mixGroups.length;
+    var avail = W - gap*(n-1);
+    var lastRight = -1e9;
+    D.mixGroups.forEach(function(g){
+      var w = avail * g[period] / total;
+      var need = g.fig.offsetWidth || 90;
+      var fits = w >= need + 6 && x >= lastRight + 8;
+      g.fig.style.left = x+"px";
+      g.fig.style.opacity = fits ? "1" : "0";
+      if(fits) lastRight = x + need;
+      x += w + gap;
+    });
+  }
+  $$(".seg button[data-period]").forEach(function(b){ b.addEventListener("click", function(){ autoplay = false; update(b.getAttribute("data-period")); }); });
+  update("a");
+  responsive(bar, function(){ placeFigs(D.mixGroups.reduce(function(a,g){ return a+g[period]; },0)); });
+  /* one orchestrated moment: the mix shifts to 2025 shortly after it scrolls into view */
+  var autoplay = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(autoplay && "IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){
+      if(es[0].isIntersecting){ io.disconnect(); setTimeout(function(){ if(autoplay) update("b"); }, 1100); }
+    }, {threshold:.6});
+    io.observe(bar);
+  }
+})();
+
+/* =====================================================================
+   PHASES + DEALS CHART
+   ===================================================================== */
+var phaseSel = 3, dealMetric = "value", rerenderDeals;
+(function(){
+  var wrap = $("#lpr-phases"), panel = $("#lpr-phase-panel");
+  D.phases.forEach(function(p, i){
+    var b = h("button",{type:"button", role:"tab", id:"lpr-ph-"+i, "aria-selected": i===phaseSel?"true":"false", "aria-controls":"lpr-phase-panel", tabindex: i===phaseSel?"0":"-1"},
+      '<span class="n">Phase '+(i+1)+'</span><span class="t">'+p.t+'</span><span class="y">'+p.y+'</span>');
+    b.addEventListener("click", function(){ select(i); });
+    b.addEventListener("keydown", function(e){
+      if(e.key==="ArrowRight"||e.key==="ArrowLeft"){ e.preventDefault(); var n=(i+(e.key==="ArrowRight"?1:-1)+4)%4; select(n); wrap.children[n].focus(); }
+    });
+    wrap.appendChild(b);
+  });
+  function select(i){
+    phaseSel = i;
+    $$("button", wrap).forEach(function(b, j){ b.setAttribute("aria-selected", j===i?"true":"false"); b.setAttribute("tabindex", j===i?"0":"-1"); });
+    panel.setAttribute("aria-labelledby", "lpr-ph-"+i);
+    panel.innerHTML = "<p>"+D.phases[i].p+"</p>";
+    if(rerenderDeals) rerenderDeals();
+  }
+  select(phaseSel);
+})();
+(function(){
+  var el = $("#lpr-c-deals");
+  function render(W){
+    el.innerHTML = "";
+    var isV = dealMetric==="value";
+    var vals = isV ? D.dealValue : D.dealCount;
+    var H = W<560 ? 250 : 300, m = {l:isV?34:44, r:6, t:26, b:26};
+    var iw = W-m.l-m.r, ih = H-m.t-m.b;
+    var max = isV ? 8 : 1000, step = isV ? 2 : 250;
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"img", "aria-label":"African VC "+(isV?"deal value in US$ billion":"number of deals")+", 2015 to 2025"}, el);
+    var g = s("g",{transform:"translate("+m.l+","+m.t+")"}, svg);
+    var grid = s("g",{class:"grid tick"}, g);
+    for(var v=0; v<=max; v+=step){
+      var y = ih - v/max*ih;
+      if(v>0) s("line",{x1:0, x2:iw, y1:y, y2:y}, grid);
+      txt(grid, -8, y+4, isV ? fmt(v) : fmt(v), {"text-anchor":"end"});
+    }
+    var band = iw/vals.length, bw = Math.min(24, band*0.62);
+    var ph = D.phases[phaseSel], peak = vals.indexOf(Math.max.apply(null, vals));
+    vals.forEach(function(v, i){
+      var yr = D.years[i], inPh = yr>=ph.from && yr<=ph.to;
+      var x = i*band + (band-bw)/2, bh = v/max*ih;
+      var grp = s("g",{class: inPh ? "" : "dim"}, g);
+      s("rect",{class:"hit", x:i*band, y:0, width:band, height:ih}, grp);
+      s("path",{class:"mk", d:barPath(x, ih-bh, bw, bh, "up"), fill:col("var(--blue)")}, grp);
+      if(i===0 || i===peak || i===vals.length-1){
+        txt(grp, x+bw/2, ih-bh-7, isV ? "$"+fmt(v,1)+"bn" : fmt(v), {class:"val","text-anchor":"middle"});
+      }
+      if(W>=480 || i%2===0) txt(grp, x+bw/2, ih+17, String(yr), {"text-anchor":"middle"});
+      setTip(grp, "<b>"+yr+"</b>"+tipRows([["Deal value","US$"+fmt(D.dealValue[i],1)+"bn"],["Deals",fmt(D.dealCount[i])]]), yr+": US$"+fmt(D.dealValue[i],1)+"bn, "+fmt(D.dealCount[i])+" deals");
+    });
+    s("line",{class:"base", x1:0, x2:iw, y1:ih, y2:ih}, g);
+    dataTable(el, ["Year","Deal value (US$bn)","Deals"], D.years.map(function(y,i){ return [y, fmt(D.dealValue[i],1), fmt(D.dealCount[i])]; }));
+  }
+  rerenderDeals = responsive(el, render);
+  pressGroup($("#lpr-deals-toggle"), "data-m", function(m){
+    dealMetric = m; $("#lpr-deals-sub").textContent = m==="value" ? "Deal value, US$ billion" : "Number of deals"; rerenderDeals();
+  });
+})();
+
+/* =====================================================================
+   INVESTOR TYPE dumbbell
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-c-investors");
+  var rows = D.investors.slice().sort(function(a,b){ return (b[2]-b[1])-(a[2]-a[1]) || b[2]-a[2]; });
+  function render(W){
+    el.innerHTML = "";
+    var narrow = W<560, lw = narrow ? 118 : 210, rw = narrow ? 52 : 70, rh = 32;
+    var m = {t:22, b:26}, iw = W-lw-rw, H = m.t + rows.length*rh + m.b, max = 50;
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"img", "aria-label":"Investor type shares, 2022 to 2024 versus 2025"}, el);
+    var g = s("g",{transform:"translate("+lw+","+m.t+")"}, svg);
+    var grid = s("g",{class:"grid tick"}, g);
+    for(var v=0; v<=max; v+=10){ var x=v/max*iw; s("line",{x1:x,x2:x,y1:-6,y2:rows.length*rh}, grid); txt(grid, x, rows.length*rh+18, v+"%", {"text-anchor":"middle"}); }
+    txt(g, iw+rw-4, -8, "Change", {"text-anchor":"end"});
+    var cA = col("var(--earlier)"), cB = col("var(--violet)");
+    rows.forEach(function(r, i){
+      var y = i*rh + rh/2, xa = r[1]/max*iw, xb = r[2]/max*iw, d = r[2]-r[1];
+      var grp = s("g",null,g);
+      s("rect",{class:"hit", x:-lw, y:i*rh, width:W, height:rh}, grp);
+      var nm = narrow ? r[0].replace("Development finance institutions","DFIs").replace("Sovereign wealth funds","Sovereign funds").replace("Insurance companies","Insurers").replace("Corporate investors","Corporates").replace("Private individuals","Individuals") : r[0];
+      txt(grp, -12, y+4, nm, {"text-anchor":"end", class:"lab"});
+      s("line",{x1:Math.min(xa,xb), x2:Math.max(xa,xb), y1:y, y2:y, stroke:"#CFCBE0","stroke-width":3,"stroke-linecap":"round"}, grp);
+      var mk = s("g",{class:"mk"}, grp);
+      s("circle",{cx:xa, cy:y, r:5.5, fill:cA, stroke:"#fff","stroke-width":2}, mk);
+      s("circle",{cx:xb, cy:y, r:5.5, fill:cB, stroke:"#fff","stroke-width":2}, mk);
+      var big = Math.abs(d)>=6, lo = Math.min(xa,xb);
+      if(big && lo >= 22){
+        var aLeft = xa < xb;
+        txt(grp, aLeft ? xa-10 : xa+10, y+4, r[1]+"", {"text-anchor": aLeft?"end":"start"});
+        txt(grp, aLeft ? xb+10 : xb-10, y+4, r[2]+"", {class:"val","text-anchor": aLeft?"start":"end"});
+      } else {
+        var t0 = txt(grp, Math.max(xa,xb)+10, y+4, "", {});
+        var a0 = s("tspan",null,t0); a0.textContent = r[1]+" to ";
+        var b0 = s("tspan",{class:"val"},t0); b0.textContent = r[2];
+        b0.setAttribute("style","fill:"+col("var(--ink)")+";font-weight:500");
+      }
+      txt(grp, iw+rw-4, y+4, d===0 ? "0" : signed(d), {class: big?"val":"", "text-anchor":"end"});
+      setTip(grp, "<b>"+r[0]+"</b>"+tipRows([["2022–2024",r[1]+"%",cA],["2025",r[2]+"%",cB],["Change",(d===0?"0":signed(d))+" pts"]]), r[0]+": "+r[1]+"% in 2022 to 2024, "+r[2]+"% in 2025");
+    });
+    dataTable(el, ["Investor type","2022–2024 (%)","2025 (%)"], D.investors.map(function(r){ return [r[0], r[1], r[2]]; }));
+  }
+  responsive(el, render);
+})();
+
+/* =====================================================================
+   DEBT vs EQUITY
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-c-debt"), mode = "abs", rr;
+  function render(W){
+    el.innerHTML = "";
+    var pct = mode==="pct", H = W<560 ? 250 : 290, m = {l:pct?40:48, r:6, t:24, b:26};
+    var iw = W-m.l-m.r, ih = H-m.t-m.b, max = pct ? 100 : 7000, step = pct ? 25 : 1000;
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"img", "aria-label":"Debt and equity investment, 2019 to 2025"}, el);
+    var g = s("g",{transform:"translate("+m.l+","+m.t+")"}, svg);
+    var grid = s("g",{class:"grid tick"}, g);
+    for(var v=0; v<=max; v+=step){ var y = ih - v/max*ih; if(v>0) s("line",{x1:0,x2:iw,y1:y,y2:y}, grid); if(!pct && v%2000) continue; txt(grid, -8, y+4, pct ? v+"%" : fmt(v), {"text-anchor":"end"}); }
+    var band = iw/D.debtEq.length, bw = Math.min(24, band*.5), cD = col("var(--blue)"), cE = "#8FB2EE";
+    D.debtEq.forEach(function(r, i){
+      var tot = r[1]+r[2], dv = pct ? r[1]/tot*100 : r[1], ev = pct ? r[2]/tot*100 : r[2];
+      var x = i*band + (band-bw)/2, dh = dv/max*ih, eh = ev/max*ih;
+      var grp = s("g",null,g);
+      s("rect",{class:"hit", x:i*band, y:0, width:band, height:ih}, grp);
+      var mk = s("g",{class:"mk"}, grp);
+      s("path",{d:barPath(x, ih-dh, bw, dh, "flat"), fill:cD}, mk);
+      s("path",{d:barPath(x, ih-dh-2-eh+ (pct?2:0), bw, eh-(pct?2:0), "up"), fill:cE}, mk);
+      var share = Math.round(r[1]/tot*100);
+      if(pct) txt(grp, x+bw/2, -8, share+"%", {class:"val","text-anchor":"middle"});
+      else if(i===0 || i===D.debtEq.length-1) txt(grp, x+bw/2, ih-dh-eh-10, "$"+fmt(tot/1000,1)+"bn", {class:"val","text-anchor":"middle"});
+      txt(grp, x+bw/2, ih+17, String(r[0]), {"text-anchor":"middle"});
+      setTip(grp, "<b>"+r[0]+"</b>"+tipRows([["Debt","US$"+fmt(r[1])+"m",cD],["Equity","US$"+fmt(r[2])+"m",cE],["Total","US$"+fmt(tot)+"m"],["Debt share",share+"%"]]), r[0]+": debt US$"+fmt(r[1])+"m, equity US$"+fmt(r[2])+"m");
+    });
+    s("line",{class:"base", x1:0, x2:iw, y1:ih, y2:ih}, g);
+    dataTable(el, ["Year","Debt (US$m, approx.)","Equity (US$m, approx.)","Debt share"], D.debtEq.map(function(r){ return [r[0], fmt(r[1]), fmt(r[2]), Math.round(r[1]/(r[1]+r[2])*100)+"%"]; }));
+  }
+  rr = responsive(el, render);
+  pressGroup($("#lpr-debt-toggle"), "data-m", function(m){ mode = m; $("#lpr-debt-sub").textContent = m==="abs" ? "US$ million (approximate, read from the report's chart)" : "Share of total startup funding, %. Labels show the debt share."; rr(); });
+  $("#lpr-debt-sub").textContent = "US$ million (approximate, read from the report's chart)";
+})();
+
+/* =====================================================================
+   AID CUTS
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-c-aid");
+  function render(W){
+    el.innerHTML = "";
+    var rh = 50, bh = 14, H = D.aid.length*rh + 4, valW = 64, iw = W - valW, max = 60;
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"img", "aria-label":"Decline in aid"}, el);
+    var cR = col("var(--down)");
+    D.aid.forEach(function(r, i){
+      var y = i*rh, w = r[1]/max*iw;
+      var grp = s("g",null,svg);
+      s("rect",{class:"hit", x:0, y:y, width:W, height:rh}, grp);
+      txt(grp, 0, y+15, r[0], {class:"lab"});
+      s("path",{class:"mk", d:barPath(0, y+24, w, bh, "right"), fill:cR, "fill-opacity": r[2] ? .38 : 1}, grp);
+      txt(grp, w+8, y+35, "−"+fmt(r[1],1)+"%", {class:"val"});
+      setTip(grp, "<b>"+r[0]+"</b>"+tipRows([["Change","−"+fmt(r[1],1)+"%"]]), r[0]+": down "+fmt(r[1],1)+"%");
+    });
+    dataTable(el, ["Measure","Change (%)"], D.aid.map(function(r){ return [r[0], "−"+fmt(r[1],1)]; }));
+  }
+  responsive(el, render);
+})();
+
+/* =====================================================================
+   DFI EXPLORER (Table 1)
+   ===================================================================== */
+(function(){
+  var list = $("#lpr-dfi-list"), filt = "all", sort = "share";
+  function render(){
+    list.innerHTML = "";
+    var rows = D.dfis.filter(function(d){ return filt==="all" || d.g===filt; });
+    rows.sort(sort==="share" ? function(a,b){ return b.share-a.share || a.n.localeCompare(b.n); } : function(a,b){ return a.n.localeCompare(b.n); });
+    rows.forEach(function(d, i){
+      var id = "lpr-dfi-"+d.n.replace(/\W/g,"");
+      var row = h("div",{class:"dfi-row"});
+      var btn = h("button",{type:"button","aria-expanded":"false","aria-controls":id},
+        '<span class="dfi-name"><b>'+d.n+'</b><span>'+d.full+'</span></span>'+
+        '<span class="dfi-meter"><span class="meter" aria-hidden="true"><i style="width:'+Math.min(d.share,100)+'%"></i></span><em>'+(d.share<10?fmt(d.share,1):fmt(d.share))+'%'+(d.plus?'+':'')+'</em><span class="dfi-basis">'+d.basis+'</span></span>'+
+        '<span class="chev" aria-hidden="true"></span>');
+      var det = h("dl",{class:"dfi-detail", id:id, hidden:""},
+        '<div><dt>Financial size, 2025</dt><dd>'+d.size+'</dd></div>'+
+        '<div><dt>Core mandate</dt><dd>'+d.mandate+'</dd></div>'+
+        '<div><dt>Geographic focus</dt><dd>'+d.focus+'</dd></div>'+
+        '<div style="display:none"><dt>Group</dt><dd>'+D.groupNames[d.g]+'</dd></div>'+
+        (d.note ? '<p class="note">'+d.note+'</p>' : ''));
+      btn.addEventListener("click", function(){
+        var open = btn.getAttribute("aria-expanded")==="true";
+        btn.setAttribute("aria-expanded", open?"false":"true");
+        if(open) det.setAttribute("hidden",""); else det.removeAttribute("hidden");
+        postHeight();
+      });
+      row.appendChild(btn); row.appendChild(det); list.appendChild(row);
+    });
+    postHeight();
+  }
+  pressGroup($("#lpr-dfi-filter"), "data-g", function(g){ filt = g; render(); });
+  pressGroup($("#lpr-dfi-sort"), "data-s", function(v){ sort = v; render(); });
+  render();
+})();
+
+/* =====================================================================
+   WHERE DFI MONEY WENT
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-c-where"), view = "country", metric = "value", rr;
+  function render(W){
+    el.innerHTML = "";
+    var isC = view==="country", data = (isC ? D.countries : D.dfiDeals).slice();
+    var useDeals = !isC && metric==="deals";
+    if(useDeals) data.sort(function(a,b){ return b[2]-a[2]; });
+    var narrow = W<560, lw = narrow ? 92 : 120, valW = 64, rh = 26, bh = 14;
+    var iw = W - lw - valW, H = data.length*rh + 6;
+    var max = Math.max.apply(null, data.map(function(d){ return useDeals ? d[2] : d[1]; }));
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"img", "aria-label": isC ? "DFI deal value by country" : "DFI deal "+(useDeals?"count":"value")+" by institution"}, el);
+    var cT = col("var(--teal)");
+    data.forEach(function(d, i){
+      var v = useDeals ? d[2] : d[1], y = i*rh, w = Math.max(2, v/max*iw);
+      var hl = (isC && d[0]==="Kenya") || (!isC && d[0]==="IFC");
+      var grp = s("g",null,svg);
+      s("rect",{class:"hit", x:0, y:y, width:W, height:rh}, grp);
+      txt(grp, lw-10, y+rh/2+4, d[0], {"text-anchor":"end", class:"lab"});
+      s("path",{class:"mk", d:barPath(lw, y+(rh-bh)/2, w, bh, "right"), fill:cT}, grp);
+      txt(grp, lw+w+8, y+rh/2+4, fmt(v)+(d[3]?"*":""), {class: hl ? "val" : ""});
+      var rows = [["Deal value","US$"+fmt(d[1])+"m"]];
+      if(d[2]!==undefined) rows.push(["Deals",fmt(d[2])]);
+      if(!isC) rows.push(["Share of value",fmt(d[1]/76634*100,1)+"%"]);
+      setTip(grp, "<b>"+d[0]+"</b>"+tipRows(rows)+(d[3]?'<span style="display:block;margin-top:4px;color:#C9CCD8">'+d[3]+'</span>':""), d[0]+": US$"+fmt(d[1])+"m"+(d[2]!==undefined?", "+d[2]+" deals":""));
+    });
+    if(isC) dataTable(el, ["Country","Deal value (US$m)","Deals"], D.countries.map(function(d){ return [d[0], fmt(d[1]), d[2]!==undefined?d[2]:"n/a"]; }));
+    else dataTable(el, ["DFI","Deal value (US$m)","Deals"], D.dfiDeals.map(function(d){ return [d[0], fmt(d[1]), d[2]]; }));
+  }
+  rr = responsive(el, render);
+  pressGroup($("#lpr-where-toggle"), "data-v", function(v){
+    view = v; var isC = v==="country";
+    $("#lpr-where-metric").hidden = isC;
+    $("#lpr-where-title").textContent = isC ? "Biggest markets by deal value, US$ million" : (metric==="deals" ? "Who put the money in: number of deals" : "Who put the money in: deal value, US$ million");
+    $("#lpr-where-sub").textContent = isC ? "Top 15 countries, single-country deals only" : "All 12 DFIs in the dataset";
+    $("#lpr-where-note").textContent = isC ? "Multi-country and regional deals are excluded because their amounts cannot be split. 2026 is a partial year." : "The IFC is three times the size of the next DFI. *Proparco is understated: 342 of its African deals have no year and are left out.";
+    rr();
+  });
+  pressGroup($("#lpr-where-metric"), "data-m", function(m){
+    metric = m; $("#lpr-where-title").textContent = m==="deals" ? "Who put the money in: number of deals" : "Who put the money in: deal value, US$ million";
+    $("#lpr-where-note").textContent = (m==="deals" ? "By value, the IFC is three times the size of the next DFI. " : "The IFC is three times the size of the next DFI. ") + "*Proparco is understated: 342 of its African deals have no year and are left out.";
+    rr();
+  });
+})();
+
+/* =====================================================================
+   GROUP SIZES (horizontal bars)
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-c-groups");
+  function render(W){
+    el.innerHTML = "";
+    var narrow = W < 420, lw = narrow ? 128 : 170, valW = 48, rh = narrow ? 40 : 36, bh = 14;
+    var iw = W - lw - valW, H = D.groups.length*rh + 4, max = 180;
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"img", "aria-label":"Combined size of DFIs by group, US$ billion"}, el);
+    var cB = col("var(--blue)");
+    D.groups.forEach(function(d, i){
+      var y = i*rh, w = Math.max(2, d[1]/max*iw);
+      var grp = s("g",null,svg);
+      s("rect",{class:"hit", x:0, y:y, width:W, height:rh}, grp);
+      var words = d[0].split(" "), lines = [], cur = "", maxCh = narrow ? 19 : 26;
+      words.forEach(function(wd){ if((cur+" "+wd).trim().length > maxCh && cur){ lines.push(cur); cur = wd; } else cur = (cur+" "+wd).trim(); });
+      if(cur) lines.push(cur);
+      var y0 = y + rh/2 + 4 - (lines.length-1)*7;
+      lines.forEach(function(l, j){ txt(grp, lw-10, y0 + j*14, l, {"text-anchor":"end", class:"lab"}); });
+      s("path",{class:"mk", d:barPath(lw, y+(rh-bh)/2, w, bh, "right"), fill:cB}, grp);
+      txt(grp, lw+w+8, y+rh/2+4, "\u2248"+d[1], {class: d[1]>=90 ? "val" : ""});
+      setTip(grp, "<b>"+d[0]+"</b>"+tipRows([["Combined size","\u2248US$"+d[1]+"bn"]]), d[0]+": about US$"+d[1]+"bn");
+    });
+    dataTable(el, ["Group","US$bn (approx.)"], D.groups.map(function(d){ return [d[0], d[1]]; }));
+  }
+  responsive(el, render);
+})();
+
+/* =====================================================================
+   BALANCE SHEET CHANGE (diverging)
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-c-bs"), sort = "group", rr;
+  function render(W){
+    el.innerHTML = "";
+    var rows = D.bs.slice(), items = [];
+    if(sort==="value"){ rows.sort(function(a,b){ return b[1]-a[1]; }); items = rows.map(function(r){ return {r:r}; }); }
+    else {
+      items.push({hd:"African institutions"});
+      rows.filter(function(r){ return r[2]==="afr"; }).forEach(function(r){ items.push({r:r}); });
+      items.push({hd:"International institutions"});
+      rows.filter(function(r){ return r[2]==="int"; }).forEach(function(r){ items.push({r:r}); });
+    }
+    var lw = 104, rh = 21, bh = 12, minV = -15, maxV = 40, padR = 36, padL = 36;
+    var iw = W - lw - padL - padR, H = items.length*rh + 26;
+    var sx = function(v){ return lw + padL + (v-minV)/(maxV-minV)*iw; }, x0 = sx(0);
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"img", "aria-label":"Annual change in DFI balance sheets"}, el);
+    var grid = s("g",{class:"grid tick"}, svg);
+    (W < 420 ? [-10,0,20] : [-10,0,10,20,30]).forEach(function(v){ var x = sx(v); if(v!==0) s("line",{x1:x,x2:x,y1:0,y2:items.length*rh}, grid); txt(grid, x, items.length*rh+16, (v>0?"+":v<0?"−":"")+Math.abs(v)+"%", {"text-anchor":"middle"}); });
+    var cU = col("var(--up)"), cD = col("var(--down)");
+    items.forEach(function(it, i){
+      var y = i*rh;
+      if(it.hd){ txt(svg, 0, y+rh/2+5, it.hd, {style:"font-weight:600;fill:"+col("var(--ink)")+";font-size:12px"}); return; }
+      var r = it.r, v = r[1], grp = s("g",null,svg);
+      s("rect",{class:"hit", x:0, y:y, width:W, height:rh}, grp);
+      txt(grp, lw-6, y+rh/2+4, r[0], {"text-anchor":"end", class:"lab"});
+      var x1 = sx(v), w = Math.max(1.5, Math.abs(x1-x0));
+      s("path",{class:"mk", d: v>=0 ? barPath(x0, y+(rh-bh)/2, w, bh, "right") : barPath(x0-w, y+(rh-bh)/2, w, bh, "left"), fill: v>=0 ? cU : cD}, grp);
+      txt(grp, v>=0 ? x0+w+5 : x0-w-5, y+rh/2+4, signed(v)+"%", {"text-anchor": v>=0?"start":"end", class: Math.abs(v)>=10 ? "val" : ""});
+      setTip(grp, "<b>"+r[0]+"</b>"+tipRows([["Change, 2025","≈"+signed(v)+"%"],["Group", r[2]==="afr"?"African institution":"International institution"]]), r[0]+": about "+signed(v)+"%");
+    });
+    s("line",{class:"base", x1:x0, x2:x0, y1:0, y2:items.length*rh}, svg);
+    dataTable(el, ["Institution","Change (%, approx.)"], D.bs.map(function(r){ return [r[0], signed(r[1])]; }));
+  }
+  rr = responsive(el, render);
+  pressGroup($("#lpr-bs-sort"), "data-s", function(v){ sort = v; rr(); });
+})();
+
+/* =====================================================================
+   SMALL SHARE BARS
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-share-bars");
+  [["IFC",7,"Fund investments as a share of long-term commitments, fiscal 2026"],["DFC",5,"Investment funds as a share of its US$43.4bn portfolio, end of fiscal 2025"]].forEach(function(d){
+    var c = h("div",null,'<h5>'+d[0]+': '+d[1]+'%</h5><p>'+d[2]+'</p><div class="thin" role="img" aria-label="'+d[1]+'% of total"><i style="width:'+d[1]+'%;background:var(--violet)"></i><i style="flex:1;background:var(--wash-2)"></i></div>');
+    el.appendChild(c);
+  });
+})();
+
+/* =====================================================================
+   ROUTES + TABLE 2
+   ===================================================================== */
+(function(){
+  var wrap = $("#lpr-routes"), note = $("#lpr-route-note"), tbody = $("#lpr-t2 tbody"), sel = "ded";
+  D.t2.forEach(function(r){
+    var tr = h("tr",{"data-r":r[1]}, "<td>"+r[0]+"</td><td>"+r[2]+"</td><td>"+r[3]+"</td><td>"+r[4]+"</td><td>"+r[5]+"</td>");
+    tbody.appendChild(tr);
+  });
+  var all = {k:"all", t:"All 13 DFIs", s:"Show every route", who:""};
+  D.routes.concat([all]).forEach(function(r){
+    if(r.k==="all") return;
+    var n = D.t2.filter(function(x){ return x[1]===r.k; }).length;
+    var b = h("button",{type:"button","data-k":r.k,"aria-pressed": r.k===sel?"true":"false"}, "<b>"+r.t+"</b><span>"+r.s+"</span><small>"+n+" DFIs: "+r.who+"</small>");
+    b.addEventListener("click", function(){ sel = (sel===r.k ? "all" : r.k); update(); });
+    wrap.appendChild(b);
+  });
+  function update(){
+    $$("button", wrap).forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-k")===sel ? "true":"false"); });
+    $$("tr[data-r]", tbody).forEach(function(tr){ tr.hidden = !(sel==="all" || tr.getAttribute("data-r")===sel); });
+    var r = D.routes.filter(function(x){ return x.k===sel; })[0];
+    note.innerHTML = r ? r.note+' <span class="muted sans" style="font-size:13px">Select the route again to show all 13 DFIs.</span>' : "Showing all 13 DFIs. Select a route to filter.";
+    postHeight();
+  }
+  update();
+})();
+
+/* =====================================================================
+   NETWORK
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-c-net"), side = $("#lpr-net-side");
+  var deg = {}, nbr = {};
+  D.links.forEach(function(l){ [0,1].forEach(function(j){ var a=l[j], b=l[1-j]; deg[a]=(deg[a]||0)+1; (nbr[a]=nbr[a]||[]).push(b); }); });
+  var dfiSet = {}; D.links.forEach(function(l){ dfiSet[l[0]] = 1; });
+  var dfis = Object.keys(dfiSet).sort(function(a,b){ return deg[b]-deg[a] || a.localeCompare(b); });
+  var mgrs = Object.keys(deg).filter(function(k){ return !dfiSet[k]; });
+  var bary = function(m){ var s0=0; nbr[m].forEach(function(d){ s0 += dfis.indexOf(d); }); return s0/nbr[m].length; };
+  mgrs.sort(function(a,b){ return deg[b]-deg[a] || bary(a)-bary(b); });
+  var active = null, nodes = {}, linkEls = [];
+  function defaultSide(){
+    side.innerHTML = "<h5>Concentrated relationships</h5><p>Partech Africa II brought together seven DFIs at its first close. The IFC links to seven managers in these examples, and BII, FMO and Norfund to four each.</p><p>Select any name to see who it is connected to.</p>";
+  }
+  function focus(name){
+    active = name;
+    el.classList.toggle("focus", !!name);
+    Object.keys(nodes).forEach(function(k){ nodes[k].classList.toggle("on", !!name && (k===name || nbr[name].indexOf(k)>-1)); });
+    linkEls.forEach(function(le){ le.el.classList.toggle("on", !!name && (le.a===name || le.b===name)); });
+    if(!name){ defaultSide(); return; }
+    var isD = !!dfiSet[name], list = nbr[name].slice().sort();
+    side.innerHTML = "<h5>"+name+"</h5><p>"+(isD ? "Backs "+list.length+" of the managers cited in the report." : "Backed by "+list.length+" DFI"+(list.length>1?"s":"")+" cited in the report."+(list.length>2?" Simultaneous reprioritisation by these institutions would hit this manager several times over.":""))+"</p><ul>"+list.map(function(x){ return "<li><span>"+x+"</span><span class='muted'>"+(dfiSet[x]?"DFI":"Manager")+"</span></li>"; }).join("")+"</ul>";
+  }
+  function render(W){
+    el.innerHTML = ""; nodes = {}; linkEls = [];
+    var rh = 30, n = Math.max(dfis.length, mgrs.length), H = n*rh + 30;
+    var narrow = W < 520, bwL = narrow ? 72 : 110, bwR = narrow ? Math.min(190, W - 72 - 70) : 190, bhh = 22;
+    var svg = s("svg",{width:W, height:H, viewBox:"0 0 "+W+" "+H, role:"group", "aria-label":"DFI and fund manager relationships"}, el);
+    txt(svg, 0, 12, "DFIs", {style:"font-weight:600"});
+    txt(svg, W, 12, "Fund managers", {style:"font-weight:600","text-anchor":"end"});
+    var offL = (n-dfis.length)*rh/2 + 26, offR = (n-mgrs.length)*rh/2 + 26;
+    var pos = {};
+    dfis.forEach(function(d, i){ pos[d] = {x:bwL, y:offL + i*rh + bhh/2}; });
+    mgrs.forEach(function(m, i){ pos[m] = {x:W-bwR, y:offR + i*rh + bhh/2}; });
+    var lg = s("g",null,svg);
+    D.links.forEach(function(l){
+      var a = pos[l[0]], b = pos[l[1]], mx = (a.x+b.x)/2;
+      var p = s("path",{class:"link", d:"M"+a.x+","+a.y+" C"+mx+","+a.y+" "+mx+","+b.y+" "+b.x+","+b.y}, lg);
+      linkEls.push({el:p, a:l[0], b:l[1]});
+    });
+    function node(name, x, y, w, isD){
+      var g = s("g",{class:"node"+(isD?" dfi":""), tabindex:"0", role:"button", "aria-label":name+", "+deg[name]+" links"}, svg);
+      s("rect",{x:x, y:y-bhh/2, width:w, height:bhh, rx:5}, g);
+      var label = name;
+      var maxCh = Math.floor((w-30)/6.6);
+      if(label.length > maxCh) label = label.slice(0, maxCh-1)+"…";
+      txt(g, x+8, y+4, label, {class:"lab", style:"font-size:12px"});
+      txt(g, x+w-8, y+4, String(deg[name]), {"text-anchor":"end", style:"font-size:11px;font-variant-numeric:tabular-nums"});
+      var t = s("title",null,g); t.textContent = name;
+      g.addEventListener("pointerenter", function(e){ if(e.pointerType!=="touch") focus(name); });
+      g.addEventListener("pointerleave", function(e){ if(e.pointerType!=="touch") focus(null); });
+      g.addEventListener("focus", function(){ focus(name); });
+      g.addEventListener("blur", function(){ focus(null); });
+      g.addEventListener("click", function(){ focus(active===name ? null : name); });
+      g.addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); focus(active===name?null:name); } });
+      nodes[name] = g;
+    }
+    dfis.forEach(function(d){ node(d, 0, pos[d].y, bwL, true); });
+    mgrs.forEach(function(m){ node(m, W-bwR, pos[m].y, bwR, false); });
+    if(active) focus(active); else defaultSide();
+  }
+  responsive(el, render);
+})();
+
+/* =====================================================================
+   OPENINGS / CLOSINGS LANES
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-lanes"), yrs = [2024,2025,2026];
+  var html = '<div class="hd"></div>'+yrs.map(function(y){ return '<div class="yr hd">'+y+'</div>'; }).join("");
+  [["open","Opened or expanded","var(--up)"],["close","Closed or redirected","var(--down)"]].forEach(function(l){
+    html += '<div class="ln"><i style="background:'+l[2]+'"></i>'+l[1]+'</div>';
+    yrs.forEach(function(y){
+      var evs = D.lanes[l[0]][y];
+      html += '<div><span class="yr-m">'+y+'</span>'+(evs.length ? evs.map(function(e){ return '<div class="ev '+l[0]+'"><b>'+e[0]+'</b>'+e[1]+'</div>'; }).join("") : '<span class="muted" style="font-size:13px">None noted in the report</span>')+'</div>';
+    });
+  });
+  el.innerHTML = html;
+})();
+
+/* =====================================================================
+   FUND TIMELINE
+   ===================================================================== */
+(function(){
+  var el = $("#lpr-tl");
+  D.funds.forEach(function(f){
+    if(f.brk){
+      el.appendChild(h("div",{class:"tl-break","data-brk":""},'<div></div><div class="tl-rail"></div><div class="lbl"><b>2025: aid cuts take effect.</b> USAID closes, the UK announces its cut to 0.3% of GNI, and the DFI share of VC fund commitments falls to 27%.</div>'));
+      return;
+    }
+    var it = h("div",{class:"tl-item","data-a":f.a||"none"},
+      '<div class="tl-date">'+f.d+'</div><div class="tl-rail"><i></i></div><div class="tl-card"><h5><span class="d-m">'+f.d+'</span>'+f.m+' <span>'+f.s+'</span></h5><p>'+f.p+'</p>'+(f.a?'<span class="arch-chip">'+D.archNames[f.a]+'</span>':'')+'</div>');
+    el.appendChild(it);
+  });
+  pressGroup($("#lpr-tl-filter"), "data-a", function(a){
+    $$(".tl-item", el).forEach(function(it){ it.hidden = !(a==="all" || it.getAttribute("data-a")===a); });
+    postHeight();
+  });
+})();
+
+/* =====================================================================
+   ALTERNATIVES
+   ===================================================================== */
+(function(){
+  var icons = {
+    lp:'<svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="currentColor"/></svg>',
+    ind:'<svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 1.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg>',
+    lim:'<svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'
+  };
+  var colors = {lp:"var(--violet-deep)", ind:"var(--ink-2)", lim:"var(--ink-3)"};
+  var leg = $("#lpr-alt-legend");
+  Object.keys(D.altStatus).forEach(function(k){ leg.appendChild(h("li",{class:"status", style:"margin-top:0;color:"+colors[k]}, icons[k]+'<span style="color:var(--ink-2)">'+D.altStatus[k].t+'</span>')); });
+  var wrap = $("#lpr-alts");
+  D.alts.forEach(function(a){
+    wrap.appendChild(h("article",{class:"alt-card"}, '<h4>'+a.h+'</h4><span class="status" style="color:'+colors[a.st]+'">'+icons[a.st]+'<span style="color:var(--ink-2)">'+D.altStatus[a.st].t+'</span></span><p class="big">'+a.big+'</p><p>'+a.p+'</p>'));
+  });
+})();
+
+/* =====================================================================
+   FINDINGS
+   ===================================================================== */
+(function(){
+  var wrap = $("#lpr-findings-list");
+  D.findings.forEach(function(f, i){
+    var id = "lpr-f-"+i, open = i===0;
+    var d = h("div",{class:"finding"});
+    var b = h("button",{type:"button","aria-expanded":open?"true":"false","aria-controls":id}, '<span class="fn">'+(i+1)+'</span><span class="ft">'+f[0]+'</span><span class="chev" aria-hidden="true"></span>');
+    var body = h("div",{class:"fb", id:id}, "<p>"+f[1]+"</p>");
+    if(!open) body.hidden = true;
+    b.addEventListener("click", function(){ var o = b.getAttribute("aria-expanded")==="true"; b.setAttribute("aria-expanded", o?"false":"true"); body.hidden = o; postHeight(); });
+    d.appendChild(b); d.appendChild(body); wrap.appendChild(d);
+  });
+})();
+
+/* =====================================================================
+   RECOMMENDATION TABS
+   ===================================================================== */
+(function(){
+  var tabs = $$("#lpr-rec-tabs [role=tab]");
+  function sel(t){
+    tabs.forEach(function(x){ var on = x===t; x.setAttribute("aria-selected", on?"true":"false"); x.setAttribute("tabindex", on?"0":"-1"); $("#"+x.getAttribute("aria-controls")).hidden = !on; });
+    postHeight();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener("click", function(){ sel(t); });
+    t.addEventListener("keydown", function(e){
+      if(e.key==="ArrowRight"||e.key==="ArrowLeft"){ e.preventDefault(); var n = tabs[(i+(e.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length]; sel(n); n.focus(); }
+    });
+  });
+})();
+
+/* =====================================================================
+   REFERENCES, CITATION, PDF
+   ===================================================================== */
+(function(){
+  var ol = $("#lpr-refs");
+  ol.innerHTML = D.refs.map(function(r){
+    return "<li>"+r[0]+(r[1] ? ' Available at: <a href="'+r[1]+'" rel="noopener" target="_blank">'+r[1].replace(/^https?:\/\//,"")+'</a>' : "")+(r[2] ? " (Accessed: "+r[2]+")." : "")+"</li>";
+  }).join("");
+  var btn = $("#lpr-cite-btn"), lbl = btn.querySelector("span");
+  btn.addEventListener("click", function(){
+    var text = $("#lpr-cite").textContent.replace(/\s+/g," ").trim();
+    function done(){ lbl.textContent = "Citation copied"; setTimeout(function(){ lbl.textContent = "Copy citation"; }, 2200); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, fallback); } else fallback();
+    function fallback(){ var ta = h("textarea"); ta.value = text; ta.style.position="fixed"; ta.style.opacity="0"; root.appendChild(ta); ta.select(); try{ document.execCommand("copy"); done(); }catch(e){} ta.remove(); }
+  });
+  var pdf = root.getAttribute("data-pdf");
+  if(pdf){ var a = $("#lpr-pdf"); a.href = pdf; a.hidden = false; }
+  $$("a[href^='http']").forEach(function(a){ if(!a.closest("#lpr-refs")){ a.target = "_blank"; a.rel = "noopener"; } });
+})();
+
+/* =====================================================================
+   NAV: active section, progress, smooth scroll
+   ===================================================================== */
+(function(){
+  var links = $$(".bar nav a"), prog = $(".progress");
+  var secs = links.map(function(a){ return $(a.getAttribute("href")); });
+  links.forEach(function(a, i){
+    a.addEventListener("click", function(e){ e.preventDefault(); secs[i].scrollIntoView({behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"}); });
+  });
+  function onScroll(){
+    var R = root.getBoundingClientRect(), vh = window.innerHeight;
+    var p = Math.min(1, Math.max(0, -R.top / Math.max(1, R.height - vh)));
+    prog.style.width = (p*100)+"%";
+    var cur = -1;
+    secs.forEach(function(s0, i){ if(s0.getBoundingClientRect().top < vh*0.35) cur = i; });
+    links.forEach(function(a, i){ if(i===cur) a.setAttribute("aria-current","true"); else a.removeAttribute("aria-current"); });
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+})();
+
+/* =====================================================================
+   EMBED SUPPORT: report height to a parent page (for auto-sizing iframes)
+   ===================================================================== */
+var lastH = 0;
+function postHeight(){
+  if(window.parent === window) return;
+  requestAnimationFrame(function(){
+    var hgt = Math.ceil(root.getBoundingClientRect().height);
+    if(Math.abs(hgt-lastH) > 2){ lastH = hgt; window.parent.postMessage({type:"lpr:height", height:hgt}, "*"); }
+  });
+}
+if(window.ResizeObserver) new ResizeObserver(postHeight).observe(root);
+window.addEventListener("load", function(){ renderers.forEach(function(r){ r(true); }); postHeight(); });
+if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ renderers.forEach(function(r){ r(true); }); });
+
+})();
+</script>
+</body>
+</html>
